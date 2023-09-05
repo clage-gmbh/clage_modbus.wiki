@@ -9,55 +9,85 @@ In this Project you can find detailed descriptions including example application
   * [About](#about)
   * [Hardware](#hardware)
   * [Documentation](#documentation)
-  * [Topology](#topology)
+  * [Wiring](#wiring)
   * [Usage](#usage)
   * [License](#license)
 
 ## About
 
 To control distributed instant water heaters in a building, they need to be part a network.
-This can be done by radio interfaces using [ISM](https://en.wikipedia.org/wiki/ISM_radio_band) bands.
-More reliable and interference-free networking devices can be done by wire.
-High reliability combined with a minimum installation effort and optimum economy can be reached by Modbus (see [Topology](#topology)).
+This can be done by radio interfaces using [ISM](https://en.wikipedia.org/wiki/ISM_radio_band) bands (WLAN or BLE).
+More reliable and interference-free networking of devices can be done by wire.
+High reliability combined with a minimum installation effort and optimum economy can be reached by [Modbus](https://en.wikipedia.org/wiki/Modbus) (see [Topology](#topology)).
 
 ## Hardware
 
-At the [ISH 2023 CLAGE announced](https://www.haustechnikdialog.de/News/27889/Neue-E-Durchlauferhitzer-auf-der-ISH-2023) a new device called **ISX** providing [**REST API**](https://github.com/clage-gmbh/rest_api) by WLAN and **Modbus RTU** by wire.
+As part of the [ISH 2023, CLAGE announced](https://www.haustechnikdialog.de/News/27889/Neue-E-Durchlauferhitzer-auf-der-ISH-2023) a new device called **ISX** providing [**REST API**](https://github.com/clage-gmbh/rest_api) by WLAN and **Modbus RTU** by wire.
 
 * [ISX in CLAGE Product Guide](https://www.clage.com/de/Mediacenter/b432f34c5a997c8e7c806a895ecc5e25/CLAGE-Produkt-Guide-de.pdf) *page 4 upper left*
 
+CLAGE devices can be combined with plenty other modbus RTU devices within a shared bus and using shared gateways.
+
 ## Documentation
 
-The REST API documentation can be found in a [clage-gmbh/rest_api](https://github.com/clage-gmbh/rest_api).
+The REST API documentation can be found in [clage-gmbh/rest_api](https://github.com/clage-gmbh/rest_api).
 
-For using the Modbus RTU interface there is an open source [command line tool written in Python](https://github.com/clage-gmbh/clage_modbus/clage_modbus/clage_modbus.py) to demonstrate the usage.
 The mapping of the device parameters to the modbus register addresses is provided as a
 
-* [CSV table](https://github.com/clage-gmbh/clage_modbus/clage_modbus_mapping.csv) and a
-* [Python map](https://github.com/clage-gmbh/clage_modbus/clage_modbus_mapping.py)
+* [CSV table](../../blob/main/clage_modbus/clage_modbus_mapping.csv) and a
+* [Python map](../../blob/main/clage_modbus/clage_modbus_mapping.py)
 
-The command line tools can be loaded as a module providing a python class to set and access parameters of a CLAGE device.
+For using the Modbus RTU interface there is an open source [command line tool written in Python](https://github.com/clage-gmbh/clage_modbus/clage_modbus/clage_modbus.py) to demonstrate the usage.
+This command line tool, can be loaded as a python module providing a class to access parameters of a CLAGE device.
 
-## Topology
+As an example there are two scripts available providing simple graphical display:
 
-Like any other Modbus RTU device, a water heater can be connected to a Modbus RTU to TCP gateway.
+* [clage_modbus_gui1.py](../../blob/main/clage_modbus/clage_modbus_gui1.py)
+* [clage_modbus_gui2.py](../../blob/main/clage_modbus/clage_modbus_gui2.py)
+
+## Wiring
+
+* Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
+* The wiring should preferably be done with a YCYM 2x2x0,8 or J-Y(St)Y 2x2x0,8 cable.
+* Using the **correct cable quality**, the wire can be routed directly together with the power supply cables according to **DIN VDE 0829 part 522** or **DIN EN 50090-5-2**.
+* CLAGE devices do not provide any termination.
+* The bus shall be **terminated on both sides** by a single 120 &#8486; resistor or a correct bias network with termination.
+* CLAGE devices can be mixed with other modbus RTU devices on the same bus.
+  * Each device needs to be set to a unique modbus server ID in the range of 1 to 247.
+  * Each CLAGE device is preset to a server ID derived from the last two digits of the serial number. Due to the fact that `0`is used for modbus broadcast, each device with a serial number ending with `00` is preset to server ID 100.
+  * Each device must be configured to the same [baudrate](https://en.wikipedia.org/wiki/Baud), the same type of parity and the same number of stopbits. Default of CLAGE devices is `19200,n,1`
+
+Like any other RTU Modbus RTU device, CLAGE instant water heaters may be connected to a bus that is connected to a modbus RTU/TCP gateway.
 This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [`clage_modbus.py`](https://github.com/clage-gmbh/clage_modbus/clage_modbus/clage_modbus.py) option `-i`  or `--ip_addr`).
 
-This allows the advantages of both concepts to be used:
+Combining modbus RTU bus topology with gateways to LAN allows the advantages of both concepts to be used:
 
-* A single YCYM 2x2x0,8 or J-Y(St) Y 2x2x0,8 wire can be installed as a [bus network](https://en.wikipedia.org/wiki/Bus_network) to connect several devices.
-According to DIN VDE 0829 Teil 522 bzw. DIN EN 50090-5-2, this cable may be routed directly together with the power supply cables.
+* A single wire can be installed to connect several devices.
+* The wire may be routed directly together with the power supply cables.
 * Such buses can be connected at any point to a LAN using a single gateway per bus (not per device).
 
 With this concept one can connect plenty devices distributed over a huge building with minimum costs and installation effort.
 No [star network](https://en.wikipedia.org/wiki/Star_network) or separated wire channels are needed.
-Reliable, interference-free wired networking with optimum economy and higher reliability than .
+This leads to interference-free wired networking with optimum economy and higher reliability than any radio interface.
 
 > **Hint**: Behind the RTU/TCP modbus gateway the water heating devices can be controlled by [**Modbus TCP**](https://en.wikipedia.org/wiki/Modbus#Modbus_TCP_frame_format) only. There is no REST API as provided over WLAN and thus the smartphone APP will not work with that.
 
 ## Usage
 
-see Wiki page [[clage_modbus.py]]
+Each CLAGE instant water heater can be controlled in the same way as known from any existing modbus devices.
+Control parameters are therefore mapped to modbus registers:
+
+* [CSV table](../../blob/main/clage_modbus/clage_modbus_mapping.csv) and a
+* [Python map](../../blob/main/clage_modbus/clage_modbus_mapping.py)
+
+Any device capable of making modbus client requests can be configured to read and write water heater parameters.
+
+This can be done by a PC with
+
+1. a EIA-485 UART interface or
+2. over LAN using a RTU/TCP gateway
+
+For test an demonstration CLAGE is providing a python script,  see Wiki page [[clage_modbus.py]]
 
 ## License
 
