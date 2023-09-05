@@ -33,8 +33,8 @@ This command line tool, can be loaded as a python module providing a class to ac
 
 As an example there are two scripts available providing simple graphical display:
 
-* [clage_modbus_gui1.py](../../blob/main/clage_modbus/clage_modbus_gui1.py)
-* [clage_modbus_gui2.py](../../blob/main/clage_modbus/clage_modbus_gui2.py)
+* [clage_modbus_gui1.py](../blob/main/clage_modbus/clage_modbus_gui1.py)
+* [clage_modbus_gui2.py](../blob/main/clage_modbus/clage_modbus_gui2.py)
 
 ## Wiring
 
@@ -49,7 +49,7 @@ As an example there are two scripts available providing simple graphical display
   * Each device must be configured to the same [baudrate](https://en.wikipedia.org/wiki/Baud), the same type of parity and the same number of stopbits. Default of CLAGE devices is `19200,n,1`
 
 Like any other RTU Modbus RTU device, CLAGE instant water heaters may be connected to a bus that is connected to a modbus RTU/TCP gateway.
-This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [`clage_modbus.py`](https://github.com/clage-gmbh/clage_modbus/clage_modbus/clage_modbus.py) option `-i`  or `--ip_addr`).
+This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [`clage_modbus.py`](../blob/main/clage_modbus/clage_modbus.py) option `-i`  or `--ip_addr`).
 
 Combining modbus RTU bus topology with gateways to LAN allows the advantages of both concepts to be used:
 
@@ -68,8 +68,8 @@ This leads to interference-free wired networking with optimum economy and higher
 Each CLAGE instant water heater can be controlled in the same way as known from any existing modbus devices.
 Control parameters are therefore mapped to modbus registers:
 
-* [CSV table](../../blob/main/clage_modbus/clage_modbus_mapping.csv) and a
-* [Python map](../../blob/main/clage_modbus/clage_modbus_mapping.py)
+* [CSV table](../blob/main/clage_modbus/clage_modbus_mapping.csv) and a
+* [Python map](../blob/main/clage_modbus/clage_modbus_mapping.py)
 
 Any device capable of making modbus client requests can be configured to read and write water heater parameters.
 
