@@ -35,22 +35,23 @@ benötigt:
 
 ### Inbetriebnahme
 
-#### Optionen und Module {#optionen_und_module}
+#### Optionen und Module
 
 Kommandozeilenoptionen können mit
 
-:   `./clage_modbus.py -h`
+   `./clage_modbus.py -h`
 
 angezeigt werden. Falls das Betriebssystem nicht automatisch erkennt,
 dass die Datei ein ausführbares Python-Skript ist, kann man es auch
 explizit darauf hinweisen:
 
-:   `python3 ./clage_modbus.py -h` bzw. `python clage_modbus.py -h`
+   `python3 ./clage_modbus.py -h` bzw. `python clage_modbus.py -h`
 
 Auf [POSIX](https://de.wikipedia.org/wiki/Portable_Operating_System_Interface)
 konformen Systemen genügt es in der Regel wenn Python v3 installiert ist
 und das Skript als Ausführbar markiert wurde
-`chmod 755 clage_modbus.py`.
+
+   `chmod 755 clage_modbus.py`.
 
 Sollten Meldungen über fehlende Module erscheinen, müssen diese
 nachinstalliert werden (siehe [Installing Python
@@ -59,8 +60,7 @@ Modules](https://docs.python.org/3/installing/index.html) und
 
 :   `pip3 install -r `[**`requirements.txt`**](https://wiki.clage-gmbh.local/h/modbus/requirements.txt)
 
-Eine vollständige Installation sieht auf POSIX Systemen folgendermaßen
-aus:
+Eine vollständige Installation sieht auf POSIX Systemen folgendermaßen aus:
 
 ``` {.bash}
 git clone https://github.com/clage-gmbh/clage_modbus.git 
