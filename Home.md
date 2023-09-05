@@ -2,17 +2,6 @@
 
 In this Project you can find detailed descriptions including example applications how to control a [**CLAGE**](http://www.clage.de) device over modbus.
 
-## Table of Contents
-
-* [Using CLAGE devices with Modbus](#using-clage-devices-with-modbus)
-  * [Table of Contents](#table-of-contents)
-  * [About](#about)
-  * [Hardware](#hardware)
-  * [Documentation](#documentation)
-  * [Wiring](#wiring)
-  * [Usage](#usage)
-  * [License](#license)
-
 ## About
 
 To control distributed instant water heaters in a building, they need to be part a network.
