@@ -1,3 +1,5 @@
+<p align="center"><img src="https://www.clage.com/assets/gfx/logo.svg" alt="CLAGE GmbH" width="150"> <i>Modbus</i></p>
+
 *Für Test und als Referenzimplementierung für die Nutzung der Modbus RTU
 API eines CLAGE Durchlauferhitzers, wurde ein Werkzeug für die
 Kommandozeile in Python geschrieben.*
