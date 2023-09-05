@@ -1,6 +1,6 @@
 <p align="center"><img src="https://www.clage.com/assets/gfx/logo.svg" alt="CLAGE GmbH" width="150"> <i>Modbus</i></p>
 
-# Using CLAGE devices with Modbus networks
+# Using CLAGE devices in Modbus networks
 
 In this Project you can find detailed descriptions including example applications how to control a [**CLAGE**](https://www.clage.com/en) device over modbus.
 
