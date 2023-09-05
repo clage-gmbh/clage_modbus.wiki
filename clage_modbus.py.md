@@ -10,7 +10,7 @@ Kommandozeile in Python geschrieben.*
 Werkzeug, um einen Durchlauferhitzer von CLAGE auf der Kommandozeile
 abzufragen, zu steuern und zu testen.
 
--   [**`clage_modbus.py`**](https://wiki.clage-gmbh.local/h/modbus/clage_modbus.py)
+-   [**`clage_modbus.py`**](https://github.com/clage-gmbh/modbus/blob/main/clage_modbus/clage_modbus.py)
 
 ### Voraussetzungen
 
@@ -28,14 +28,8 @@ Zusätzlich werden die oben erwähnten
 Python (als [`map`](https://www.w3schools.com/python/ref_func_map.asp))
 benötigt:
 
--   [`clage_modbus_mapping.py`](https://wiki.clage-gmbh.local/h/modbus/clage_modbus_mapping.py)
--   [`clage_param.py`](https://wiki.clage-gmbh.local/h/modbus/clage_param.py)
-
-Im LAN der CLAGE können diese jeweils aktuell über
-
-:   <https://wiki.clage-gmbh.local/h/modbus/>
-
-bezogen werden.
+-   [`clage_modbus_mapping.py`](https://github.com/clage-gmbh/modbus/tree/main/clage_modbus/clage_modbus_mapping.py)
+-   [`clage_param.py`](https://github.com/clage-gmbh/modbus/tree/main/clage_modbus/clage_param.py)
 
 ### Inbetriebnahme
 
@@ -51,7 +45,7 @@ explizit darauf hinweisen:
 
 :   `python3 ./clage_modbus.py -h` bzw. `python clage_modbus.py -h`
 
-Auf [POSIX](wpde:Portable_Operating_System_Interface "wikilink")
+Auf [POSIX](https://de.wikipedia.org/wiki/Portable_Operating_System_Interface)
 konformen Systemen genügt es in der Regel wenn Python v3 installiert ist
 und das Skript als Ausführbar markiert wurde
 `chmod 755 clage_modbus.py`.
@@ -59,7 +53,7 @@ und das Skript als Ausführbar markiert wurde
 Sollten Meldungen über fehlende Module erscheinen, müssen diese
 nachinstalliert werden (siehe [Installing Python
 Modules](https://docs.python.org/3/installing/index.html) und
-[\#Python\_Module](#Python_Module "wikilink")) z.B. durch.
+[\#Python\_Module](#Python_Module)) z.B. durch.
 
 :   `pip3 install -r `[**`requirements.txt`**](https://wiki.clage-gmbh.local/h/modbus/requirements.txt)
 
@@ -67,11 +61,8 @@ Eine vollständige Installation sieht auf POSIX Systemen folgendermaßen
 aus:
 
 ``` {.bash}
-# Create working directory
-mkdir clage_modbus
-cd clage_modbus
-# Get files from CLAGE server
-wget --no-check-certificate -A py,csv,txt,sh -r -p -E -k -K -nd -np -e robots=off https://wiki.clage-gmbh.local/h/modbus/
+git clone https://github.com/clage-gmbh/clage_modbus.git 
+cd clage_modbus/clage_modbus
 # Make python and shell executable
 chmod 755 *.py *.sh
 # Install requirements
@@ -90,7 +81,7 @@ möglichst mit Isolation verwendet werden:
 -   z.B. [WaveShare USB TO RS232 RS485 TTL Industrial Isolated
     Converter](https://eckstein-shop.de/WaveShareUSBTORS232RS485TTLIndustrialIsolatedConverter)
 
-Beim Anschluss ist darauf zu achten, dass der EIA-48 Bus
+Beim Anschluss ist darauf zu achten, dass der EIA-485 Bus
 
 1.  an beiden Enden mit je einem
     [Abschlusswiderstand](wpde:Eingangswiderstand "wikilink") versehen
