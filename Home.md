@@ -1,3 +1,3 @@
 Welcome to the CLAGE Modbus Wiki!
 
-* [[/clage_modbus.py/]]
+* [[clage_modbus.py]]
