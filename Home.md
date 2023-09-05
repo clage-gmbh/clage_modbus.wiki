@@ -25,8 +25,8 @@ The REST API documentation can be found in [clage-gmbh/rest_api](https://github.
 
 The mapping of the device parameters to the modbus register addresses is provided as a
 
-* [CSV table](../../blob/main/clage_modbus/clage_modbus_mapping.csv) and a
-* [Python map](../../blob/main/clage_modbus/clage_modbus_mapping.py)
+* [CSV table](../blob/main/clage_modbus/clage_modbus_mapping.csv) and a
+* [Python map](../blob/main/clage_modbus/clage_modbus_mapping.py)
 
 For using the Modbus RTU interface there is an open source [command line tool written in Python](https://github.com/clage-gmbh/clage_modbus/clage_modbus/clage_modbus.py) to demonstrate the usage.
 This command line tool, can be loaded as a python module providing a class to access parameters of a CLAGE device.
