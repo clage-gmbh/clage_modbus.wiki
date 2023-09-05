@@ -420,33 +420,22 @@ Veränder der Temperaturvorgabe ist damit auch so möglich.
 
 :   `./clage_modbus.py -s97 -R temp_setpoint_C10 temp_setpoint_C10=45.5`
 
-Die Option `-R` oder lang `--run` list eine Folge von Aktionen die aus
+Die Option `-R` oder lang `--run` liest eine Folge von Aktionen die aus
 
--   Lesezugriffen bestehen wenn nur der Parametername gegeben ist (z.B.
-    `temp_setpoint_C10`)
--   Schreibzugriffe in ihrer
+* Lesezugriffen bestehen wenn nur der Parametername gegeben ist (z.B. `temp_setpoint_C10`)
+* Schreibzugriffe in ihrer
+    * rohen Form `<Parametername>`{=html}`:``<Ganzzahl>`{=html} (z.B. `temp_setpoint_C10:365`)
+    * oder als Ausdruck `<Parametername>`{=html}`=``<Ausdruck>`{=html} (z.B. `temp_setpoint_C10=36.5`)
+* Wartezeiten in Sekunden `wait:``<Zahl>`{=html}`<Einheit>`{=html} (z.B. `wait:1s`)
 
-:\* rohen Form `<Parametername>`{=html}`:``<Ganzzahl>`{=html} (z.B.
-`temp_setpoint_C10:365`)
+Zusammen mit der Option `--cycle` oder kurz `-c` kann man damit den Stimulus für einfache Tests erzeugen.
+Will man z.B. auf dem Modbus regelmäßigen Datenverkehr den man am Display erkennen kann, so kann man zyklisch die Temperatur verändern.
 
-:\* oder als Ausdruck `<Parametername>`{=html}`=``<Ausdruck>`{=html}
-(z.B. `temp_setpoint_C10=36.5`)
+`./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 wait:1s temp_setpoint_C10=35 wait:1s`
 
--   Wartezeiten in Sekunden `wait:``<Zahl>`{=html}`<Einheit>`{=html}
-    (z.B. `wait:1s`)
+Will man jetzt jeweils noch den Wert zurück lesen um auch auf diesem Weg die Übertragung zu prüfen, kann man in die Sequenz Lesezugriffe einfügen.
 
-Zusammen mit der Option `--cycle` oder kurz `-c` kann man damit den
-Stimulus für einfache Tests erzeugen. Will man z.B. auf dem Modbus
-regelmäßigen Datenverkehr den man am Display erkennen kann, so kann man
-zyklisch die Temperatur verändern.
-
-:   `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 wait:1s temp_setpoint_C10=35 wait:1s`
-
-Will man jetzt jeweils noch den Wert zurück lesen um auch auf diesem Weg
-die Übertragung zu prüfen, kann man in die Sequenz Lesezugriffe
-einfügen.
-
-:   `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:1s temp_setpoint_C10=35 temp_setpoint_C10 wait:1s`
+`./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:1s temp_setpoint_C10=35 temp_setpoint_C10 wait:1s`
 
 Man erhält
 
@@ -459,50 +448,37 @@ Man erhält
 bis das Skript mit Ctrl-C abgebrochen wird.
 
 Hinter `wait:` können Zeiten mit Einheiten verwendet werden:
+* `ms` Millisekunden
+* `s` Sekunden
+* `min` Minuten
+* `h` Stunde
+* `d` Tage
+* `w` Wochen
 
--   `ms` Millisekunden
--   `s` Sekunden
--   `min` Minuten
--   `h` Stunde
--   `d` Tage
--   `w` Wochen
+Zusätzlich kann die Zeit eine Gleitkommazahl sein.
+Einen schnelleren Ablauf bekommt als also mit
 
-Zusätzlich kann die Zeit eine Gleitkommazahl sein. Einen schnelleren
-Ablauf bekommt als also mit
-
-:   `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:250ms temp_setpoint_C10=35 temp_setpoint_C10 wait:250ms`
+`./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:250ms temp_setpoint_C10=35 temp_setpoint_C10 wait:250ms`
 
 oder gleichbedeutend auch
 
-:   `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:.25s temp_setpoint_C10=35 temp_setpoint_C10 wait:.25s`
+`./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:.25s temp_setpoint_C10=35 temp_setpoint_C10 wait:.25s`
 
-Da diese Sequenzen in der Regel öfters den gleichen Parameter verwenden
-und die Parameternamen sprechend als eher lang sind, kann man sie auf
-der Zeile kürzen, indem man mit der Option `--alias` kurz `-a` eine
-Abkürzung vorgibt. Zusätzlich darf man `wait` auch ohne Alias mit `w`
-abkürzen. Das Beispiel oben kann also auch so geschrieben werden.
+Da diese Sequenzen in der Regel öfters den gleichen Parameter verwenden und die Parameternamen sprechend als eher lang sind, kann man sie auf der Zeile kürzen, indem man mit der Option `--alias` kurz `-a` eine Abkürzung vorgibt.
+Zusätzlich darf man `wait` auch ohne Alias mit `w` abkürzen.
+Das Beispiel oben kann also auch so geschrieben werden.
 
-:   `./clage_modbus.py -s97 -a t=temp_setpoint_C10 -cR t=45.5 t w:.25s t=35 t w:.25s`
+`./clage_modbus.py -s97 -a t=temp_setpoint_C10 -cR t=45.5 t w:.25s t=35 t w:.25s`
 
-Diese Schreibweise ist zwar kompakter, wirkt aber in dieser Form auch
-schon eher kryptisch.
+Diese Schreibweise ist zwar kompakter, wirkt aber in dieser Form auch schon eher kryptisch.
 
-Für komplexere Abläufe, kann man die in `clage_modbus.py` definierte
-Klasse `clage_modbus` auch in eigenen Python Skripten einbinden.
+Für komplexere Abläufe, kann man die in `clage_modbus.py` definierte Klasse `clage_modbus` auch in eigenen Python Skripten einbinden.
 
-#### Python Sequenzen {#python_sequenzen}
+#### Python Sequenzen
 
-Da es wenig Sinn macht in einer
-[Skriptsprache](wpde:Skriptsprache "wikilink") wie
-[Python](wpde:Python_(Programmiersprache) "wikilink") wieder ein
-Skriptsprache zu
-[implementieren](wpde:Implementierung#Softwaretechnik "wikilink"), sind
-keine komplexeren Vorgänge als konstante zyklische Sequenzen direkt auf
-der Kommandozeile vorgesehen. Wer komplexere Vorgänge implementieren
-möchte, der kann sehr einfach die Klassen `clage_modbus` in einem
-eigenen Pythonskript verwenden. Das soll hier am Beispiel einer
-Temperaturrampe gezeigt werden.
-`{{Falte/Zu|<code>clage_modbus_temp_ramp.py</code>}}`{=mediawiki}
+Da es wenig Sinn macht in einer [Skriptsprache](wpde:Skriptsprache "wikilink") wie [Python](wpde:Python_(Programmiersprache) "wikilink") wieder ein Skriptsprache zu [implementieren](wpde:Implementierung#Softwaretechnik "wikilink"), sind keine komplexeren Vorgänge als konstante zyklische Sequenzen direkt auf der Kommandozeile vorgesehen.
+Wer komplexere Vorgänge implementieren möchte, der kann sehr einfach die Klassen `clage_modbus` in einem eigenen Python Skript verwenden.
+Das soll hier am Beispiel einer Temperaturrampe gezeigt werden.
 
 ``` {.python}
 #!/usr/bin/env python3
@@ -531,22 +507,14 @@ while True:
 # EOF
 ```
 
-```{=mediawiki}
-{{Falte/Ende}}
-```
-Dieses Beispiel übernimmt alle nicht zu verändernden Funktionen des oben
-beschriebenen Werkzeugs für die Kommandozeile, lädt die Datei aber nicht
-als auszuführendes Skript sondern als Modul. Dadurch wird die Funktion
-`main()` des Werkzeugs nicht aufgerufen. Stattdessen kann man die
-Vorgänge im eigenen Skript selbst steuern, aber mit allem Komfort der
-darunter liegenden Klasse des ursprünglichen Werkzeugs.
+Dieses Beispiel übernimmt alle nicht zu verändernden Funktionen des oben beschriebenen Werkzeugs für die Kommandozeile, lädt die Datei aber nicht als auszuführendes Skript sondern als Modul.
+Dadurch wird die Funktion `main()` des Werkzeugs nicht aufgerufen.
+Stattdessen kann man die Vorgänge im eigenen Skript selbst steuern, aber mit allem Komfort der darunter liegenden Klasse des ursprünglichen Werkzeugs.
 
-#### Shell Sequenzen {#shell_sequenzen}
+#### Shell Sequenzen
 
-Das Python Skript lässt sich natürlich auch aus jedem anderen Skript
-heraus verwenden. Das Beispiel der Temperaturrampe lässt sich z.B. auch
-als Shell-Skript erstelle.
-`{{Falte/Zu|<code>clage_modbus_temp_ramp.sh</code>}}`{=mediawiki}
+Das Python Skript lässt sich natürlich auch aus jedem anderen Skript heraus verwenden.
+Das Beispiel der Temperaturrampe lässt sich z.B. auch als Shell-Skript erstellen.
 
 ``` {.bash}
 #!/bin/bash
@@ -574,25 +542,12 @@ done
 #EOF
 ```
 
-```{=mediawiki}
-{{Falte/Ende}}
-```
-#### Modbus GUI {#modbus_gui}
+#### Modbus GUI
 
-```{=mediawiki}
-{{Datei|Beispiel_einer_GUI_mit_clage_modbus_und_python_TK.png|Beispiel einer graphischen Anzeige mit clage_modbus und Python TK}}
-```
-Wer eine richtige interaktive GUI mit einem Modbus Klienten erstellen
-möchte, der sollte das nicht mit einem synchronen Modbus Klienten wie
-`pymodbus.client.sync` machen, da die GUI ansonsten während der Abfragen
-blockiert. Dafür ist die Klasse `clage_modbus` eigentlich nicht
-entwickelt worden. Wer aber einfach nur ein paar simple Anzeigen und
-Aktionen mit einem graphischen Frontend versehen möchte, der kann das
-indem er `tk` zusammen mit `clage_modbus` verwendet.
+Wer eine richtige interaktive GUI mit einem Modbus Klienten erstellen möchte, der sollte das nicht mit einem synchronen Modbus Klienten wie `pymodbus.client.sync` machen, da die GUI ansonsten während der Abfragen blockiert.
+Dafür ist die Klasse `clage_modbus` eigentlich nicht entwickelt worden.
+Wer aber einfach nur ein paar simple Anzeigen und Aktionen mit einem graphischen Frontend versehen möchte, der kann das indem er `tk` zusammen mit `clage_modbus` verwendet.
 
-```{=mediawiki}
-{{Falte/Zu|Quelltext von [https://wiki.clage-gmbh.local/h/modbus/clage_modbus_gui1.py <code>clage_modbus_gui1.py</code>]}}
-```
 ``` {.python}
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
@@ -645,27 +600,18 @@ window.mainloop()
 # EOF
 ```
 
-```{=mediawiki}
-{{Falte/Ende}}
-```
-Dieses Beispiel öffnet ein Fenster. Fügt in das Fenster einen Rahmen für
-ein Label ein. Fügt in den Rahmen ein Label mit einer zu zeigenden
-Variablen ein. Danach wird alles angezeigt und die Arbeitsschleife der
-GUI betrieben. Mit `after()` wird dafür gesorgt, dass ein Objekt der
-Klasse `clage_modbus` einmal pro Sekunde nach der aktuellen
-Temperatureinstellung gefragt wird. Aus diesem Wert, wird die
-String-Variable des Labels aktualisiert. Das Beispiel übernimmt
-ansonsten die Eigenschaften von `clage_modbus.py` und wird genauso mit
-Angabe der Server ID gestartet.
+Dieses Beispiel öffnet ein Fenster.
+Fügt in das Fenster einen Rahmen für ein Label ein.
+Fügt in den Rahmen ein Label mit einer zu zeigenden Variablen ein.
+Danach wird alles angezeigt und die Arbeitsschleife der GUI betrieben.
+Mit `after()` wird dafür gesorgt, dass ein Objekt der Klasse `clage_modbus` einmal pro Sekunde nach der aktuellen Temperatureinstellung gefragt wird.
+Aus diesem Wert, wird die String-Variable des Labels aktualisiert.
+Das Beispiel übernimmt ansonsten die Eigenschaften von `clage_modbus.py` und wird genauso mit Angabe der Server ID gestartet.
 
-:   `./clage_modbus_gui.py -s97`
+`./clage_modbus_gui.py -s97`
 
-Mit dieser Methode kann man sich relativ einfach ein eigenes Widget zur
-Anzeige eines zu [pollenden](wpde:Polling_(Informatik) "wikilink")
-Parameters erstellen. Erstellt man mehrere dieser Widgets für
-verschiedene Parameter in einem Grid-Layout, erhält man eine
-kontinuierliche Anzeige der Werte.
-`{{Falte/Zu|Quelltext von [https://wiki.clage-gmbh.local/h/modbus/clage_modbus_gui2.py <code>clage_modbus_gui2.py</code>]}}`{=mediawiki}
+Mit dieser Methode kann man sich relativ einfach ein eigenes Widget zur Anzeige eines zu [pollenden](wpde:Polling_(Informatik) "wikilink") Parameters erstellen.
+Erstellt man mehrere dieser Widgets für verschiedene Parameter in einem Grid-Layout, erhält man eine kontinuierliche Anzeige der Werte.
 
 ``` {.python}
 #!/usr/bin/env python3
@@ -743,61 +689,37 @@ window.mainloop()
 # EOF
 ```
 
-```{=mediawiki}
-{{Falte/Ende}}
-```
 ### Changelog
 
 -   **v0.1.6**: Added check for CLAGE magic at AIN\[400\] and check for
     register mapping version AIN\[401\].AIN\[402\].
 
-:   
+### Tipps und Tricks
 
-    :   ```{=mediawiki}
-        {{n}}
-        ```
-        This needs a ESP FW version \>
-        [**83b606845a54**](git:DX3_DSX_ESP/commit/83b606845a54200629e3f265c26e31e1aef71d40 "wikilink")
-        17.08.2023.
+#### Python Module
 
-### Tipps und Tricks {#tipps_und_tricks}
+Einige Module haben in den Archiven nicht exakt den Namen mit dem sie importiert werden.
+So kann z.B. das Modul `dateutil` auch unter `python-dateutil` vorliegen.
+Besonders in den Systemeigenen Paketverwaltungen wird oft auch die Skriptsprache und sogar deren Version vor den Namen gestellt, um sie von gleichnamigen Modulen anderen Sprachen oder Versionen zu unterscheiden.
+Will man z.B. `dateutil` für Python Version 3 unter Ubuntu 22.04.3 LTS nicht mit `pip3` sondern mit der Systemeigenen Paketverwaltung installieren, geht das so.
 
-#### Python Module {#python_module}
+`sudo apt-get install python3-dateutil`
 
-Einige Module haben in den Archiven nicht exakt den Namen mit dem sie
-importiert werden. So kann z.B. das Modul `dateutil` auch unter
-`python-dateutil` vorliegen. Besonders in den Systemeigenen
-Paketverwaltungen wird oft auch die Skriptsprache und sogar deren
-Version vor den Namen gestellt, um sie von gleichnamigen Modulen anderen
-Sprachen oder Versionen zu unterscheiden. Will man z.B. `dateutil` für
-Python Version 3 unter Ubuntu 22.04.3 LTS nicht mit `pip3` sondern mit
-der Systemeigenen Paketverwaltung installieren, geht das so.
+Ohne dieses Präfix wären weit verbreitete Funktionsbibliotheken wie z.B. `yaml` nicht identifizierbar, da es z.B. auch `node-js-yaml` als Paket gibt.
+Die Paketverwaltungen habe aber alle Funktionen, die einem dabei helfen den richtigen Namen für den benötigten Fall zu finden.
 
-:   `sudo apt-get install python3-dateutil`
+`apt-cache search dateutil`
 
-Ohne dieses Präfix wäre weit verbreitete Funktionsbibliotheken wie z.B.
-`yaml` nicht identifizierbar, da es z.B. auch `node-js-yaml` als Paket
-gibt. Die Paketverwaltungen habe aber alle Funktionen, die einem dabei
-helfen den richtigen Namen für den benötigten Fall zu finden.
+Einige Module haben aber aufgrund bereits belegter Namen auch innerhalb von Pip Installs Packages (PIP) vom importierten Namen abweichende
+Namen. In dem von `pip3` verwendeten Archiv [PyPI](https://pypi.org) (*Python Package Index*) gibt es dafür auch eine Suchfunktion z.B.
+[search dateutil](https://pypi.org/search/?q=dateutil).
+Hier kann man dann auch sehen, woher die verschiedenen Namen kommen.
+Die selbe Funktionalität wird oft von verschiedenen Entwicklern mehrfach geschrieben.
+Probleme mit Python Modulen, rühren also oft daher, dass versehentlich nicht nur die falsche Version sondern ggf. sogar die falsche Variante installiert wurde.
 
-:   `apt-cache search dateutil`
+Liegt für ein Skript oder eine Gruppe von Skripten wie hier eine Datei [**`requirements.txt`**](../blob/main/clage_modbus/requirements.txt)
+vor, kann diese dazu verwendet werden, genau die ursprünglich bei der Entwicklung verwendeten Versionen und Varianten zu installieren.[^1]
 
-Einige Module haben aber aufgrund bereits belegter Namen auch innerhalb
-von Pip Installs Packages (PIP) vom importierten Namen abweichende
-Namen. In dem von `pip3` verwendeten Archiv [PyPI](https://pypi.org)
-(*Python Package Index*) gibt es dafür auch eine Suchfunktion z.B.
-[search dateutil](https://pypi.org/search/?q=dateutil). Hier kann man
-dann auch sehen, woher die verschiedenen Namen kommen. Die selbe
-Funktionalität wird oft von verschiedenen Entwicklern mehrfach
-geschrieben. Probleme mit Python Modulen, rühren also oft daher, dass
-versehentlich nicht nur die falsche Version sondern ggf. sogar die
-falsche Variante installiert wurde.
-
-Liegt für ein Skript oder eine Gruppe von Skripten eine Datei
-[**`requirements.txt`**](https://wiki.clage-gmbh.local/h/modbus/requirements.txt)
-vor, kann diese dazu verwendet werden, genau die ursprünglich bei der
-Entwicklung verwendeten Versionen und Varianten zu installieren.[^1]
-
-:   `pip3 install -r requirements.txt`
+`pip3 install -r requirements.txt`
 
 [^1]: Kann mit `pipreqs .` im Projektverzeichnis erzeugt werden.
