@@ -1,6 +1,8 @@
-# Using CLAGE devices with Modbus
+<p align="center"><img src="https://www.clage.com/assets/gfx/logo.svg" alt="CLAGE GmbH" width="150"><i>Modbus</i></p>
 
-In this Project you can find detailed descriptions including example applications how to control a [**CLAGE**](http://www.clage.de) device over modbus.
+# Using CLAGE devices with Modbus networks
+
+In this Project you can find detailed descriptions including example applications how to control a [**CLAGE**](https://www.clage.com/en) device over modbus.
 
 ## About
 
