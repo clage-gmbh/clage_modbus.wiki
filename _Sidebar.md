@@ -1,1 +1,0 @@
-![CLAGE GmbH](https://www.clage.com/assets/gfx/logo.svg)
