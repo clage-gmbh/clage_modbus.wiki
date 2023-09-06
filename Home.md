@@ -82,7 +82,7 @@ For test an demonstration CLAGE is providing a python script,  see Wiki page [[c
 
 ## Integration
 CLAGE instant water heaters with modbus RTU can be integrated as a modbus server/slave to any other system able to operate as a modbus client/master.
-This can be done directly by modbus RTU interfacing or using a RTU/TCP gateway over LAN using modbus TCP.
+This can be done directly by modbus RTU interfacing or using a [gateway](#connect_by_gateway) to LAN (modbus TCP, MQTT), KNX or other.
 Integration is done in the same manner as with any other modbus device like wall boxes, PV charger, electricity meter, heat pumps, et al.
 
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
