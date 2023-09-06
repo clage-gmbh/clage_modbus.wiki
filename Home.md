@@ -95,7 +95,7 @@ Integration is done in the same manner as with any other modbus device like wall
 
 * **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
 
-* **[Amazon Alexa](https://alexa.amazon.com):** Über Modbus TCP (erfordert Gateway) und [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
+* **[Amazon Alexa](https://alexa.amazon.com):** via modbus TCP (gateway needed) using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
 
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
 
