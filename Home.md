@@ -117,8 +117,10 @@ Integration is done in the same manner as with any other modbus device like wall
   * e.g. [Weinzierl 5256 KNX Modbus RTU Gateway 886 1TE mit 250 frei konfigurierbaren Kanälen](https://www.steckplatz.de/Weinzierl-5256-KNX-Modbus-RTU-Gateway-886-1TE-mit-250-frei-konfigurierbaren-Kanaelen/C8S28P46)
 * Modbus RTU to **MQTT**
   * e.g. [WCC Lite – mini RTU and gateway](https://elseta.com/wcc-lite/) *MQTT and REST* (not CLAGE REST !!!)
-* Modbus RTU over air (LoRaWAN) *e.g. to link buildings*
+* Modbus RTU over air (**LoRaWAN**) *e.g. to link buildings*
   * e.g. [RS485-BL - LoRaWAN RS485-Modbus/UART Converter](https://www.antratek.de/rs485-bl-lorawan-rs485-uart-converter)
+
+And many more.
 
 ## License
 
