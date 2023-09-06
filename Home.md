@@ -80,6 +80,28 @@ This can be done by a PC with
 
 For test an demonstration CLAGE is providing a python script,  see Wiki page [[clage_modbus.py]]
 
+## Integration
+CLAGE instant water heaters with modbus RTU can be integrated as a modbus server/slave to any other system able to operate as a modbus client/master.
+This can be done directly by modbus RTU interfacing or using a RTU/TCP gateway over LAN using modbus TCP.
+Integration is done in the same manner as with any other modbus device like wall boxes, PV charger et al.
+
+* **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
+
+* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
+
+* **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
+
+* **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
+
+* **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
+
+* **[Amazon Alexa](https://alexa.amazon.com):** Über Modbus TCP (erfordert Gateway) und [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
+
+<!-- Platforms not supporting Modbus:
+* **[wibutler](https://dbt-platform.com):**
+* **[SmartThings](https://www.smartthings.com/):**
+-->
+
 ## License
 
 Copyright 2023 CLAGE GmbH, Germany
