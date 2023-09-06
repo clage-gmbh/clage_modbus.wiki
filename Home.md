@@ -97,10 +97,24 @@ Integration is done in the same manner as with any other modbus device like wall
 
 * **[Amazon Alexa](https://alexa.amazon.com):** Über Modbus TCP (erfordert Gateway) und [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
 
+* **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
+
 <!-- Platforms not supporting Modbus:
 * **[wibutler](https://dbt-platform.com):**
 * **[SmartThings](https://www.smartthings.com/):**
+* **[Google Home](https://home.google.com):** 
 -->
+
+### Connect by Gateway
+
+* Modbus RTU (twisted pair) to Modbus **TCP** (LAN)
+  * any of [Google Search](https://www.google.de/search?q=modbus+rtu+tcp+gateway)
+  * e.g. [WaveShare Industrial Serial Server RS485 to RJ45 Ethernet TCP/IP to Serial](https://eckstein-shop.de/WaveShare-Industrial-Serial-Server-RS485-to-RJ45-Ethernet-TCP-IP-to-Serial)
+* Modbus RTU to **KNX**
+  * any of [Google Search](https://www.google.de/search?q=modbus+rtu+knx)
+  * e.g. [Weinzierl 5256 KNX Modbus RTU Gateway 886 1TE mit 250 frei konfigurierbaren Kanälen](https://www.steckplatz.de/Weinzierl-5256-KNX-Modbus-RTU-Gateway-886-1TE-mit-250-frei-konfigurierbaren-Kanaelen/C8S28P46)
+* Modbus RTU to **MQTT**
+  * e.g. [WCC Lite – mini RTU and gateway](https://elseta.com/wcc-lite/) *MQTT and REST* (not CLAGE REST !!!)
 
 ## License
 
