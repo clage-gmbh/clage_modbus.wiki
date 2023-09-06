@@ -83,7 +83,7 @@ For test an demonstration CLAGE is providing a python script,  see Wiki page [[c
 ## Integration
 CLAGE instant water heaters with modbus RTU can be integrated as a modbus server/slave to any other system able to operate as a modbus client/master.
 This can be done directly by modbus RTU interfacing or using a RTU/TCP gateway over LAN using modbus TCP.
-Integration is done in the same manner as with any other modbus device like wall boxes, PV charger et al.
+Integration is done in the same manner as with any other modbus device like wall boxes, PV charger, electricity meter, heat pumps, et al.
 
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
@@ -98,6 +98,8 @@ Integration is done in the same manner as with any other modbus device like wall
 * **[Amazon Alexa](https://alexa.amazon.com):** Über Modbus TCP (erfordert Gateway) und [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
 
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
+
+* **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
 
 <!-- Platforms not supporting Modbus:
 * **[wibutler](https://dbt-platform.com):**
@@ -115,6 +117,8 @@ Integration is done in the same manner as with any other modbus device like wall
   * e.g. [Weinzierl 5256 KNX Modbus RTU Gateway 886 1TE mit 250 frei konfigurierbaren Kanälen](https://www.steckplatz.de/Weinzierl-5256-KNX-Modbus-RTU-Gateway-886-1TE-mit-250-frei-konfigurierbaren-Kanaelen/C8S28P46)
 * Modbus RTU to **MQTT**
   * e.g. [WCC Lite – mini RTU and gateway](https://elseta.com/wcc-lite/) *MQTT and REST* (not CLAGE REST !!!)
+* Modbus RTU over air (LoRaWAN) *e.g. to link buildings*
+  * e.g. [RS485-BL - LoRaWAN RS485-Modbus/UART Converter](https://www.antratek.de/rs485-bl-lorawan-rs485-uart-converter)
 
 ## License
 
