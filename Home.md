@@ -84,6 +84,7 @@ For test an demonstration CLAGE is providing a python script,  see Wiki page [[c
 CLAGE instant water heaters with modbus RTU can be integrated as a modbus server/slave to any other system able to operate as a modbus client/master.
 This can be done directly by modbus RTU interfacing or using a [gateway](#connect-by-gateway) to LAN (modbus TCP, MQTT), KNX or other.
 Integration is done in the same manner as with any other modbus device like wall boxes, PV charger, electricity meter, heat pumps, et al.
+Some systems can integrate directly RTU and some do need the use of a gateway with modbus TCP:
 
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
@@ -95,7 +96,7 @@ Integration is done in the same manner as with any other modbus device like wall
 
 * **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
 
-* **[Amazon Alexa](https://alexa.amazon.com):** via modbus TCP (gateway needed) using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
+* **[Amazon Alexa](https://alexa.amazon.com):** using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
 
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
 
