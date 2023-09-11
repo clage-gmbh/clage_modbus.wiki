@@ -94,9 +94,10 @@ Some systems can integrate directly RTU and some do need the use of a gateway wi
 
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
 
-* **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
+* **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
+  * **[Amazon Alexa](https://alexa.amazon.com):** using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K) skill
 
-* **[Amazon Alexa](https://alexa.amazon.com):** using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)
+* **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
 
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
 
