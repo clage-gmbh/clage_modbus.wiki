@@ -81,6 +81,11 @@ This can be done by a PC with
 For test an demonstration CLAGE is providing a python script,  see Wiki page [[clage_modbus.py]]
 
 ## Integration
+> **Disclaimer:** The CLAGE GmbH does not provide any service for third-party software or systems.
+We do not guarantee the accuracy, reliability, or suitability of this software or systems and are not responsible for any damages or losses resulting from its use.
+By using third-party software or systems, you agree that we are not liable for any direct, indirect, incidental, special, or consequential damages arising from the use of third-party software or systems.
+You acknowledge that you use third-party software or systems at your own risk and that you are solely responsible for any consequences that may arise.
+
 [Modbus](https://en.wikipedia.org/wiki/Modbus) is a data [communications protocol](https://en.wikipedia.org/wiki/Communications_protocol) originally published by Modicon in 1979.
 Since then, Modbus has become very popular because it is openly documented, royalty-free and easy to implement.
 As a result, it is now very widely used as an open interface on device like wall boxes, PV charger, electricity meter, heat pumps, et al.
