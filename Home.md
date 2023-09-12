@@ -127,6 +127,9 @@ Offen:
   * e.g. [WCC Lite – mini RTU and gateway](https://elseta.com/wcc-lite/) *MQTT and REST* (not CLAGE REST !!!)
 * Modbus RTU over air (**LoRaWAN**) *e.g. to link buildings*
   * e.g. [RS485-BL - LoRaWAN RS485-Modbus/UART Converter](https://www.antratek.de/rs485-bl-lorawan-rs485-uart-converter)
+* Modbus RTU/TCP to [BACnet](https://de.wikipedia.org/wiki/BACnet)
+  * e.g. [Modbus TCP & RTU Master auf BACnet IP & MS/TP Server Applikation](https://www.intesis.com/de/produkte/protocol-translator/bacnet-gateways/modbus-tcp-rtu-master-to-bacnet-ip-ms-tp-server-application)
+  * e.g. [Gateway BACnet/IP Server / Modbus RTU Master HD67671-IP-X-A1](https://www.wachendorff-prozesstechnik.de/produktgruppen/gateways-und-protokollwandler/produkte/modbus/rtu-nach-bacnet/)
 
 And many more.
 
