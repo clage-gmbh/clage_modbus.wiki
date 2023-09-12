@@ -89,7 +89,7 @@ Some systems can integrate directly RTU and some do need the use of a gateway wi
 Offen:
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
-* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
+* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/) e.g. using [Home Assistant Yellow](https://www.home-assistant.io/yellow/) ready to run server
 
 * **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
 
