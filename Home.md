@@ -90,7 +90,7 @@ Integration is done in the same manner as with any other modbus server/slave dev
 This can be done directly by modbus RTU interfacing or using a [gateway](#connect-by-gateway) to LAN (modbus TCP, MQTT), KNX or other.
 Some systems can integrate RTU devices directly and some do need the use of a gateway providing modbus TCP via LAN:
 
-Offen:
+Open Systems:
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
 * **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/) e.g. using [Home Assistant Yellow](https://www.home-assistant.io/yellow/) ready to run server
@@ -99,7 +99,7 @@ Offen:
 
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
 
-[Proprietär](https://de.wikipedia.org/wiki/Proprietär):
+[Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software):
 * **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
 
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
