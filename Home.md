@@ -137,6 +137,9 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
   * **[Amazon Alexa](https://alexa.amazon.com):** using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K) skill
 
+* **[LogicMachine](https://openrb.com/):** [LM Modbus profile description](https://openrb.com/docs/modbus.htm)
+  * **[Amazon Alexa](https://alexa.amazon.com):** using [Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K) see [Amazon Echo (Alexa) integration](https://openrb.com/amazon-echo-alexa-integration/)
+
 * **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
 
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
