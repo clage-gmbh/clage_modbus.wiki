@@ -119,6 +119,8 @@ Some systems can integrate RTU devices directly and some do need the use of a ga
 
 * **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
 
+* **[Node-RED](https://nodered.org):** [node-red-contrib-modbus](https://flows.nodered.org/node/node-red-contrib-modbus)
+
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
 
 Open systems are usually [Open-source software](https://en.wikipedia.org/wiki/Open-source_software) which can be used on suitable hardware.
