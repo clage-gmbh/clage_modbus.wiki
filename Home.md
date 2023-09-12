@@ -98,11 +98,18 @@ Some systems can integrate RTU devices directly and some do need the use of a ga
 Open Systems:
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
-* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/) e.g. using [Home Assistant Yellow](https://www.home-assistant.io/yellow/) ready to run server
+* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
 
-* **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/) e.g. using [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/)
+* **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
 
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
+
+Open systems are usually [Open-source software](https://en.wikipedia.org/wiki/Open-source_software) which can be used on suitable hardware.
+They offer the freedom of a manufacturer-independent solution.
+Most can be operated on inexpensive, readily available hardware such as the Raspberry Pi.
+In some cases there are providers of preconfigured systems (ready to run servers) e.g.:
+* [Home Assistant Yellow](https://www.home-assistant.io/yellow/)
+* [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/) an openHAB server by Dusun IoT
 
 [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software):
 * **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
