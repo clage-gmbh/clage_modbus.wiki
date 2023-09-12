@@ -81,10 +81,14 @@ This can be done by a PC with
 For test an demonstration CLAGE is providing a python script,  see Wiki page [[clage_modbus.py]]
 
 ## Integration
+[Modbus](https://en.wikipedia.org/wiki/Modbus) is a data [communications protocol](https://en.wikipedia.org/wiki/Communications_protocol) originally published by Modicon in 1979.
+Since then, Modbus has become very popular because it is openly documented, royalty-free and easy to implement.
+As a result, it is now very widely used as an open interface on device like wall boxes, PV charger, electricity meter, heat pumps, et al.
+
 CLAGE instant water heaters with modbus RTU can be integrated as a modbus server/slave to any other system able to operate as a modbus client/master.
+Integration is done in the same manner as with any other modbus server/slave device.
 This can be done directly by modbus RTU interfacing or using a [gateway](#connect-by-gateway) to LAN (modbus TCP, MQTT), KNX or other.
-Integration is done in the same manner as with any other modbus device like wall boxes, PV charger, electricity meter, heat pumps, et al.
-Some systems can integrate directly RTU and some do need the use of a gateway with modbus TCP:
+Some systems can integrate RTU devices directly and some do need the use of a gateway providing modbus TCP via LAN:
 
 Offen:
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
@@ -127,7 +131,7 @@ Offen:
   * e.g. [WCC Lite – mini RTU and gateway](https://elseta.com/wcc-lite/) *MQTT and REST* (not CLAGE REST !!!)
 * Modbus RTU over air (**LoRaWAN**) *e.g. to link buildings*
   * e.g. [RS485-BL - LoRaWAN RS485-Modbus/UART Converter](https://www.antratek.de/rs485-bl-lorawan-rs485-uart-converter)
-* Modbus RTU/TCP to [BACnet](https://de.wikipedia.org/wiki/BACnet)
+* Modbus RTU/TCP to [BACnet](https://en.wikipedia.org/wiki/BACnet)
   * e.g. [Modbus TCP & RTU Master auf BACnet IP & MS/TP Server Applikation](https://www.intesis.com/de/produkte/protocol-translator/bacnet-gateways/modbus-tcp-rtu-master-to-bacnet-ip-ms-tp-server-application)
   * e.g. [Gateway BACnet/IP Server / Modbus RTU Master HD67671-IP-X-A1](https://www.wachendorff-prozesstechnik.de/produktgruppen/gateways-und-protokollwandler/produkte/modbus/rtu-nach-bacnet/)
 
