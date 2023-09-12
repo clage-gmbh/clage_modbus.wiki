@@ -80,6 +80,23 @@ This can be done by a PC with
 
 For test an demonstration CLAGE is providing a python script,  see Wiki page [[clage_modbus.py]]
 
+## License
+
+Copyright 2023 CLAGE GmbH, Germany
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+      <http://www.apache.org/licenses/LICENSE-2.0>
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+All code here is provided under the [Apache License 2.0](https://fossa.com/blog/open-source-licenses-101-apache-license-2-0/) or above.
+
 ## Integration
 > **Disclaimer:** The CLAGE GmbH does not provide any service for third-party software or systems.
 We do not guarantee the accuracy, reliability, or suitability of this software or systems and are not responsible for any damages or losses resulting from its use.
@@ -144,25 +161,8 @@ In some cases there are providers of preconfigured systems (ready to run servers
   * e.g. [WCC Lite – mini RTU and gateway](https://elseta.com/wcc-lite/) *MQTT and REST* (not CLAGE REST !!!)
 * Modbus RTU over air (**LoRaWAN**) *e.g. to link buildings*
   * e.g. [RS485-BL - LoRaWAN RS485-Modbus/UART Converter](https://www.antratek.de/rs485-bl-lorawan-rs485-uart-converter)
-* Modbus RTU/TCP to [BACnet](https://en.wikipedia.org/wiki/BACnet)
+* Modbus RTU/TCP to [**BACnet**](https://en.wikipedia.org/wiki/BACnet)
   * e.g. [Modbus TCP & RTU Master auf BACnet IP & MS/TP Server Applikation](https://www.intesis.com/de/produkte/protocol-translator/bacnet-gateways/modbus-tcp-rtu-master-to-bacnet-ip-ms-tp-server-application)
   * e.g. [Gateway BACnet/IP Server / Modbus RTU Master HD67671-IP-X-A1](https://www.wachendorff-prozesstechnik.de/produktgruppen/gateways-und-protokollwandler/produkte/modbus/rtu-nach-bacnet/)
 
 And many more.
-
-## License
-
-Copyright 2023 CLAGE GmbH, Germany
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-      <http://www.apache.org/licenses/LICENSE-2.0>
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
-All code here is provided under the [Apache License 2.0](https://fossa.com/blog/open-source-licenses-101-apache-license-2-0/) or above.
