@@ -95,10 +95,10 @@ Integration is done in the same manner as with any other modbus server/slave dev
 This can be done directly by modbus RTU interfacing or using a [gateway](#connect-by-gateway) to LAN (modbus TCP, MQTT), KNX or other.
 Some systems can integrate RTU devices directly and some do need the use of a gateway providing modbus TCP via LAN:
 
-### Open Systems:
-* **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
-
+### Open Systems
 * **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
+
+* **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
 * **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
 
