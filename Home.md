@@ -105,7 +105,8 @@ Open Systems:
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
 
 Open systems are usually [Open-source software](https://en.wikipedia.org/wiki/Open-source_software) which can be used on suitable hardware.
-They offer the freedom of a manufacturer-independent solution.
+They offer the freedom of a manufacturer-independent solution without market restrictions.
+They were developed for building automation and not as a business model.
 Most can be operated on inexpensive, readily available hardware such as the Raspberry Pi.
 In some cases there are providers of preconfigured systems (ready to run servers) e.g.:
 * [Home Assistant Yellow](https://www.home-assistant.io/yellow/) 
