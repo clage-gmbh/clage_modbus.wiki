@@ -95,7 +95,7 @@ Integration is done in the same manner as with any other modbus server/slave dev
 This can be done directly by modbus RTU interfacing or using a [gateway](#connect-by-gateway) to LAN (modbus TCP, MQTT), KNX or other.
 Some systems can integrate RTU devices directly and some do need the use of a gateway providing modbus TCP via LAN:
 
-Open Systems:
+### Open Systems:
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 
 * **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
@@ -112,7 +112,7 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * [Home Assistant Yellow](https://www.home-assistant.io/yellow/) 
 * [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/) an openHAB server by Dusun IoT, Hangzhou, Zhejiang, China with branches in US, HK and VN
 
-[Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software):
+### [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software):
 * **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
 
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
