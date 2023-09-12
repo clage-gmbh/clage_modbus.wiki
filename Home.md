@@ -95,7 +95,7 @@ Open Systems:
 
 * **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/) e.g. using [Home Assistant Yellow](https://www.home-assistant.io/yellow/) ready to run server
 
-* **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
+* **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/) e.g. using [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/)
 
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
 
