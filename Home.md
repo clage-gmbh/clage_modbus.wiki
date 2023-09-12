@@ -96,6 +96,8 @@ Offen:
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
 
 [Proprietär](https://de.wikipedia.org/wiki/Proprietär):
+* **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
+
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
 
 * **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
