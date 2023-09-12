@@ -108,8 +108,8 @@ Open systems are usually [Open-source software](https://en.wikipedia.org/wiki/Op
 They offer the freedom of a manufacturer-independent solution.
 Most can be operated on inexpensive, readily available hardware such as the Raspberry Pi.
 In some cases there are providers of preconfigured systems (ready to run servers) e.g.:
-* [Home Assistant Yellow](https://www.home-assistant.io/yellow/)
-* [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/) an openHAB server by Dusun IoT
+* [Home Assistant Yellow](https://www.home-assistant.io/yellow/) 
+* [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/) an openHAB server by Dusun IoT, Hangzhou, Zhejiang, China with branches in US, HK and VN
 
 [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software):
 * **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
