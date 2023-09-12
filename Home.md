@@ -6,7 +6,7 @@ In this Project you can find detailed descriptions including example application
 
 ## About
 
-To control distributed instant water heaters in a building, they need to be part a network.
+To control distributed instant water heaters in a building, they need to be part of a network.
 This can be done by radio interfaces using [ISM](https://en.wikipedia.org/wiki/ISM_radio_band) bands (WLAN or BLE).
 More reliable and interference-free networking of devices can be done by wire.
 High reliability combined with a minimum installation effort and optimum economy can be reached by [Modbus](https://en.wikipedia.org/wiki/Modbus) (see [Wiring](#wiring)).
