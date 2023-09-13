@@ -105,7 +105,7 @@ You acknowledge that you use third-party software or systems at your own risk an
 
 [Modbus](https://en.wikipedia.org/wiki/Modbus) is a data [communications protocol](https://en.wikipedia.org/wiki/Communications_protocol) originally published by Modicon in 1979.
 Since then, Modbus has become very popular because it is openly documented, royalty-free and easy to implement.
-As a result, it is now very widely used as an open interface on device like wall boxes, PV charger, electricity meter, heat pumps, et al.
+As a result, it is now very widely used as an open interface on devices like wall boxes, PV charger, electricity meter, heat pumps, et al.
 
 CLAGE instant water heaters with modbus RTU can be integrated as a modbus server/slave to any other system able to operate as a modbus client/master.
 Integration is done in the same manner as with any other modbus server/slave device.
