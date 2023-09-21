@@ -125,6 +125,8 @@ For details on selected systems see [[systems]].
 
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
 
+* t.b.c.
+
 Open systems are usually [Open-source software](https://en.wikipedia.org/wiki/Open-source_software) which can be used on suitable hardware.
 They offer the freedom of a manufacturer-independent solution without market restrictions.
 They were developed for building automation and not as a business model.
@@ -149,10 +151,11 @@ In some cases there are providers of preconfigured systems (ready to run servers
 
 * **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
 
+* t.b.c.
+
 <!-- Platforms not supporting Modbus:
 * **[wibutler](https://dbt-platform.com):**
 * **[SmartThings](https://www.smartthings.com/):**
-* **[Google Home](https://home.google.com):** 
 -->
 
 ### Platforms
