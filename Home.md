@@ -115,6 +115,7 @@ Some systems can integrate RTU devices directly and some do need the use of a ga
 For details on selected systems see [[systems]].
 
 ### Open Systems
+
 * **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
 
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
@@ -136,7 +137,8 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * [Home Assistant Green](https://www.home-assistant.io/green)
 * [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/) an openHAB server by Dusun IoT, Hangzhou, Zhejiang, China with branches in US, HK and VN
 
-### [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software):
+### [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software)
+
 * **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
 
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
@@ -159,7 +161,8 @@ In some cases there are providers of preconfigured systems (ready to run servers
 -->
 
 ### Platforms
-Due to their business models, the three major platforms (Amazon Alexa, Google Home, Apple Siri) do not allow the integration of devices via free and open interfaces.
+
+Due to their business models, the three major platforms for voice control (Amazon Alexa, Google Assistant, Apple Siri) do not allow the integration of devices via free and open interfaces.
 Therefore, the integration must be carried out via a system that pays the required fees.
 This can be done in two ways.
 * Many proprietary systems offer open or free interfaces and platform connections that are funded through device costs or fees.
