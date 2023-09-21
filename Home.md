@@ -140,10 +140,8 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
 
 * **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
-  * **[Amazon Alexa](https://alexa.amazon.com):** using [myHomeControl](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K) skill
 
 * **[LogicMachine](https://openrb.com/):** [LM Modbus profile description](https://openrb.com/docs/modbus.htm)
-  * **[Amazon Alexa](https://alexa.amazon.com):** using [Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K) see [Amazon Echo (Alexa) integration](https://openrb.com/amazon-echo-alexa-integration/)
 
 * **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
 
@@ -156,6 +154,20 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * **[SmartThings](https://www.smartthings.com/):**
 * **[Google Home](https://home.google.com):** 
 -->
+
+### Platforms
+Due to their business models, the three major platforms (Amazon Alexa, Google Home, Apple Siri) do not allow the integration of devices via free and open interfaces.
+Therefore, the integration must be carried out via a system that pays the required fees.
+This can be done in two ways.
+* Many proprietary systems offer open or free interfaces and platform connections that are funded through device costs or fees.
+  * **[Amazon Alexa](https://alexa.amazon.com)**:
+    * **[myHomeControl Skill](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)**
+    * **[Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K)** see [Amazon Echo (Alexa) integration](https://openrb.com/amazon-echo-alexa-integration/)
+* Some open systems do provide platform connection that is funded by fee.
+  * **[Amazon Alexa](https://alexa.amazon.com)**:
+    * **[Home Assistant](https://www.home-assistant.io/integrations/alexa/)**
+  * **[Google Assistant](https://assistant.google.com)**:
+    * **[Home Assistant](https://www.home-assistant.io/integrations/google_assistant/)**
 
 ### Connect by Gateway
 
