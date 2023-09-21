@@ -175,6 +175,8 @@ This can be done in two ways.
   * **[Google Assistant](https://assistant.google.com)**:
     * **[Home Assistant](https://www.home-assistant.io/integrations/google_assistant/)**
 
+t.b.c.
+
 ### Connect by Gateway
 
 * Modbus RTU (twisted pair) to Modbus **TCP** (LAN)
