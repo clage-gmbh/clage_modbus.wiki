@@ -153,9 +153,12 @@ In some cases there are providers of preconfigured systems (ready to run servers
 
 * **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
 
+* **[APPMODULE KNX-IP-Router](https://bab-technologie.com/appmodule):** using [MODBUS TCP Connect](https://www.bab-appmarket.de/de/modbus-tcp-connect.html)
+
 * t.b.c.
 
-<!-- Platforms not supporting Modbus:
+<!-- Platforms in question:
+* **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** 
 * **[wibutler](https://dbt-platform.com):**
 * **[SmartThings](https://www.smartthings.com/):**
 -->
