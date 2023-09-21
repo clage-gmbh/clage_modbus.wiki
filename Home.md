@@ -117,15 +117,10 @@ For details on selected systems see [[systems]].
 ### Open Systems
 
 * **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
-
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
-
 * **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
-
 * **[Node-RED](https://nodered.org):** [node-red-contrib-modbus](https://flows.nodered.org/node/node-red-contrib-modbus)
-
 * **[FHEM](https://fhem.de/fhem.html):** [FHEM Wiki Modbus](https://wiki.fhem.de/wiki/Modbus)
-
 * t.b.c.
 
 Open systems are usually [Open-source software](https://en.wikipedia.org/wiki/Open-source_software) which can be used on suitable hardware.
@@ -140,25 +135,17 @@ In some cases there are providers of preconfigured systems (ready to run servers
 ### [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software)
 
 * **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
-
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
-
 * **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
-
 * **[LogicMachine](https://openrb.com/):** [LM Modbus profile description](https://openrb.com/docs/modbus.htm)
-
 * **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
-
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
-
 * **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
-
 * **[APPMODULE KNX-IP-Router](https://bab-technologie.com/appmodule):** using [MODBUS TCP Connect](https://www.bab-appmarket.de/de/modbus-tcp-connect.html)
-
+* **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** seit Update 4.12 mit Modbus-Baustein
 * t.b.c.
 
 <!-- Platforms in question:
-* **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** 
 * **[wibutler](https://dbt-platform.com):**
 * **[SmartThings](https://www.smartthings.com/):**
 -->
