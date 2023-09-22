@@ -138,11 +138,11 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
 * **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
 * **[LogicMachine](https://openrb.com/):** [LM Modbus profile description](https://openrb.com/docs/modbus.htm)
-* **[Apple HomeKit](https://apps.apple.com/us/app/home/id1110145103):** [using iRidium gateway](https://58iridi.com/homekit/) or [DIY](https://github.com/emelianov/modbus-SmartHome)
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
 * **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
 * **[APPMODULE KNX-IP-Router](https://bab-technologie.com/appmodule):** using [MODBUS TCP Connect](https://www.bab-appmarket.de/de/modbus-tcp-connect.html)
 * **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** seit Update 4.12 mit Modbus-Baustein
+* **[iRidium gateway](https://58iridi.com/homekit/):** *not yet available*
 * t.b.c.
 
 <!-- Platforms in question:
@@ -158,7 +158,10 @@ This can be done in two ways.
 * Many proprietary systems offer open or free interfaces and platform connections that are funded through device costs or fees.
   * **[Amazon Alexa](https://alexa.amazon.com)**:
     * **[myHomeControl Skill](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)**
-    * **[Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K)** see [Amazon Echo (Alexa) integration](https://openrb.com/amazon-echo-alexa-integration/)
+    * **[Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K)** see [Amazon Echo (Alexa) integration~(https://openrb.com/amazon-echo-alexa-integration/)
+  * **[Google Assistant](https://assistant.google.com)**:
+    * **[iRidium gateway](https://58iridi.com/homekit/)**
+
 * Some open systems do provide platform connection that is funded by fee.
   * **[Amazon Alexa](https://alexa.amazon.com)**:
     * **[Home Assistant](https://www.home-assistant.io/integrations/alexa/)**
