@@ -387,7 +387,7 @@ oder gleichbedeutend auch
 
 `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:.25s temp_setpoint_C10=35 temp_setpoint_C10 wait:.25s`
 
-Da diese Sequenzen in der Regel öfters den gleichen Parameter verwenden und die Parameternamen sprechend als eher lang sind, kann man sie auf der Zeile kürzen, indem man mit der Option `--alias` kurz `-a` eine Abkürzung vorgibt.
+Da diese Sequenzen in der Regel öfters den gleichen Parameter verwenden und die Parameternamen sprechend also eher lang sind, kann man sie auf der Zeile kürzen, indem man mit der Option `--alias` kurz `-a` eine Abkürzung vorgibt.
 Zusätzlich darf man `wait` auch ohne Alias mit `w` abkürzen.
 Das Beispiel oben kann also auch so geschrieben werden.
 
