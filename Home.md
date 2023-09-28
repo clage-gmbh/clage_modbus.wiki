@@ -28,8 +28,8 @@ The mapping of the device parameters to the modbus register addresses is provide
 * [CSV table](../blob/main/src/clage_modbus_mapping.csv) and a
 * [Python map](../blob/main/src/clage_modbus_mapping.py)
 
-For using the Modbus RTU interface there is an open source [command line tool written in Python](../blob/main/src/clage_modbus.py) to demonstrate the usage.
-This command line tool, can be loaded as a python module providing a class to access parameters of a CLAGE device.
+For using the Modbus RTU interface there is an open source command line tool written in Python [[clage_modbus.py]] to demonstrate the usage.
+This command line tool, can also be loaded as a python module providing a class to access parameters of a CLAGE device.
 
 As an example there are two scripts available providing simple graphical display:
 
@@ -49,7 +49,7 @@ As an example there are two scripts available providing simple graphical display
   * Each device must be configured to the same [baudrate](https://en.wikipedia.org/wiki/Baud), the same type of parity and the same number of stopbits. Default of CLAGE devices is `19200,n,1`
 
 Like any other RTU Modbus RTU device, CLAGE instant water heaters may be connected to a bus that is connected to a modbus RTU/TCP gateway.
-This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [`clage_modbus.py`](../blob/main/src/clage_modbus.py) option `-i`  or `--ip_addr`).
+This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [[clage_modbus.py]] option `-i`  or `--ip_addr`).
 
 Combining modbus RTU bus topology with gateways to LAN allows the advantages of both concepts to be used:
 
@@ -78,7 +78,7 @@ This can be done by a PC with
 1. a EIA-485 UART interface or
 2. over LAN using a RTU/TCP gateway
 
-For test an demonstration CLAGE is providing a python script,  see Wiki page [[clage_modbus.py]]
+For test an demonstration CLAGE is providing a python script,  see [[clage_modbus.py]]
 
 ## License
 
