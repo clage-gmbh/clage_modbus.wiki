@@ -1,6 +1,6 @@
 <p align="center"><img src="https://www.clage.com/assets/gfx/logo.svg" alt="CLAGE GmbH" width="150"> <i>Modbus</i></p>
 
-*Für Test und als Referenzimplementierung für die Nutzung der Modbus RTU API eines CLAGE Durchlauferhitzers, wurde ein Werkzeug für die Kommandozeile in Python geschrieben* (automatically translated versions [**EN**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=wapp), [**FR**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=de&_x_tr_tl=fr&_x_tr_hl=fr-FR&_x_tr_pto=wapp)).
+*Für Test und als Referenzimplementierung für die Nutzung der Modbus RTU API eines CLAGE Durchlauferhitzers, wurde ein Werkzeug für die Kommandozeile in Python geschrieben* (automatically translated versions [**EN**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=wapp), [**FR**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=de&_x_tr_tl=fr&_x_tr_hl=fr-FR&_x_tr_pto=wapp), [**NL**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=de&_x_tr_tl=nl&_x_tr_hl=nl-NL&_x_tr_pto=wapp), PT, ES, PL, RU, CS, SK, BG, SR )
 
 # `clage_modbus.py`
 
