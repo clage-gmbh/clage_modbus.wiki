@@ -367,11 +367,11 @@ Will man jetzt jeweils noch den Wert zurück lesen um auch auf diesem Weg die Ü
 
 Man erhält
 
-`455 = 45.5 °C : Outtake temperature setpoint [1/10 deg centigrade]`\
-`350 = 35.0 °C : Outtake temperature setpoint [1/10 deg centigrade]`\
-`455 = 45.5 °C : Outtake temperature setpoint [1/10 deg centigrade]`\
-`350 = 35.0 °C : Outtake temperature setpoint [1/10 deg centigrade]`\
-`455 = 45.5 °C : Outtake temperature setpoint [1/10 deg centigrade]`
+`455 = 45.5 °C : Outlet temperature setpoint [1/10 deg centigrade]`\
+`350 = 35.0 °C : Outlet temperature setpoint [1/10 deg centigrade]`\
+`455 = 45.5 °C : Outlet temperature setpoint [1/10 deg centigrade]`\
+`350 = 35.0 °C : Outlet temperature setpoint [1/10 deg centigrade]`\
+`455 = 45.5 °C : Outlet temperature setpoint [1/10 deg centigrade]`
 
 bis das Skript mit Ctrl-C abgebrochen wird.
 
@@ -601,9 +601,9 @@ setpoint = param_widget(window, 'temp_setpoint_C10', 'Setpoint')
 setpoint.grid(row=0, column=0, sticky="nsew")
 flow_max = param_widget(window, 'flow_max_lmin10', 'Flow Limit')
 flow_max.grid(row=0, column=1, sticky="nsew")
-temp_in = param_widget(window, 'temp_in_C10', 'Intake Temp.')
+temp_in = param_widget(window, 'temp_in_C10', 'Inlet Temp.')
 temp_in.grid(row=1, column=0, sticky="nsew")
-temp_out = param_widget(window, 'temp_out_C10', 'Outtake Temp.')
+temp_out = param_widget(window, 'temp_out_C10', 'Outlet Temp.')
 temp_out.grid(row=1, column=1, sticky="nsew")
 flow = param_widget(window, 'flow_lmin10', 'Water Flow')
 flow.grid(row=2, column=0, sticky="nsew")
