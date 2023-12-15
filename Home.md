@@ -50,19 +50,31 @@ For historical reasons a discrete output (DOUT) on modbus is called a **coil**, 
 In the same way discrete inputs (DIN) on modbus are sometimes called **contact**, because these switching inputs long time ago where used to read the state of a physical electrical connection.
 In the same way analog inputs and outputs have common historic names:
 
-| signal type | signal direction | short    | bits | access types | function codes | historic names   |
-| ----------- | ---------------- | -------- | ---- | ------------ | -------------- | ---------------- |
-| discrete    | output           | **dout** |  1   | read / write | 01, 05, 15     | coil             |
-| discrete    | input            | **din**  |  1   | read only    | 02             | contact          |
-| analog      | output           | **aout** | 16   | read / write | 03, 06, 16     | holding register | 
-| analog      | input            | **ain**  | 16   | read only    | 04             | input register   |
+| signal type | signal direction | short    | bits | access types | function codes | historic names   | memory mapping address |
+| ----------- | ---------------- | -------- | ---- | ------------ | -------------- | ---------------- | ---------------------- |
+| discrete    | output           | **dout** |  1   | read / write | 01, 05, 15     | coil             | 00001                  |
+| discrete    | input            | **din**  |  1   | read only    | 02             | contact          | 10001                  |
+| analog      | output           | **aout** | 16   | read / write | 03, 06, 16     | holding register | 40001                  |
+| analog      | input            | **ain**  | 16   | read only    | 04             | input register   | 30001                  |
 
 **CAUTION:** Each of the four signal types is numbered separately. So ain 0 and aout 0 are completely independent signals. For each of the four signal types, there may be a signal 0.
 
-Each parameter of a modbus device has one of these four types and a number or ID within this signal types numbering.
+Each parameter of a modbus device has one of these four types and a number or ID within this signal types numbering (0 - 9999).
 For CLAGE devices these can be found in the [modbus mapping CSV table](../blob/main/src/clage_modbus_mapping.csv).
 
+For historical reasons the four signal types are sometimes "mapped" into a common memory space.
+Therefore each of the signal types has a starting and ending address in this memory space.
+That is the reason why there can be only 10000 of each signal type.
+
+To keep thing as simple as possible, here we identify each signal by its signal type short (din, dout, ain, aout) and its ID (0 - 9999).
+As an example `aout 14` is what historically was the holding register at the memory address 40015 accessed by function codes 03, 06 and 16.
+In the same way `dout 27` is what historically was the coil at the memory address 28 accessed by function codes 01, 05 and 15.
+
 ### Data types
+
+All values are encoded as standard **big-endian** binary with the Most Significant Byte (MSB) transmitted before the Least Significant Byte (LSB).
+This is also true for data types that do need multiple registers.
+
 Beyond the signal types, each parameter can have a data type.
 Parameters of type boolean (1 bit) are represented by a discrete signal type.
 Parameter of other types (e.g. byte or word) are represented by an analog signal, as long as they fit into 16 bits.
