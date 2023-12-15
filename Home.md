@@ -72,13 +72,14 @@ In the same way `dout 27` is what historically was the coil at the memory addres
 
 ### Data types
 
-All values are encoded as standard **big-endian** binary with the Most Significant Byte (MSB) transmitted before the Least Significant Byte (LSB).
-This is also true for data types that do need multiple registers.
-
-Beyond the signal types, each parameter can have a data type.
+Beyond the signal types, each parameter does have a data type.
 Parameters of type boolean (1 bit) are represented by a discrete signal type.
 Parameter of other types (e.g. byte or word) are represented by an analog signal, as long as they fit into 16 bits.
 Parameter of larger types are represented by consecutive analog signals (also called registers).
+
+All values are encoded as standard **big-endian** binary with the Most Significant Byte (MSB) transmitted before the Least Significant Byte (LSB).
+This is also true for data types that do need multiple registers.
+E.g. the 32 bit unsigned integer 0x12345678 is transmitted in two consecutive registers the first with 0x1234 followed by the second with 0x5678 and thus with the bytes 0x12, 0x34, 0x56, 0x78 transmitted on the UART.
 
 CLAGE devices do operate with types as defined in ISO/IEC 14882:
 
