@@ -36,6 +36,29 @@ As an example there are two scripts available providing simple graphical display
 * [clage_modbus_gui1.py](../blob/main/src/clage_modbus_gui1.py)
 * [clage_modbus_gui2.py](../blob/main/src/clage_modbus_gui2.py)
 
+### Signals and Naming
+Modbus is a very old protocol with a huge historic background.
+Modbus has two times two sorts of signals.
+There are 
+* **discrete signals** also known als **boolean** or **switching** signals that can be represented by a **single bit**
+
+and there are 
+* **analog signals** also known als **registers** that are represented by **16 bits**.
+
+Both types of signals can be **input** or **output**.
+For historical reasons a discrete output (DOUT) on modbus is called a **coil**, because these switching outputs long time ago where used to drive relays or other small inductive loads.
+In the same way discrete inputs (DIN) on modbus are sometimes called **contact**, because these switching inputs long time ago where used to read the state of a physical electrical connection.
+In the same way analog inputs and outputs have common historic names:
+
+| signal type | signal direction | short    | bits | access types | function codes | historic names   |
+| ----------- | ---------------- | -------- | ---- | ------------ | -------------- | ---------------- |
+| discrete    | output           | **dout** |  1   | read / write | 01, 05, 15     | coil             |
+| discrete    | input            | **din**  |  1   | read only    | 02             | contact          |
+| analog      | output           | **aout** | 16   | read / write | 03, 06, 16     | holding register | 
+| analog      | input            | **ain**  | 16   | read only    | 04             | input register   |
+
+**CAUTION:** Each of the four signal types is numbered separately. So ain 0 and aout 0 are completely independent signals. For each of the four signal types, there may be a signal 0.
+
 ## Wiring
 
 * Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
