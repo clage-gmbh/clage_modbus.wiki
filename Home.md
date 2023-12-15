@@ -13,11 +13,9 @@ High reliability combined with a minimum installation effort and optimum economy
 
 ## Hardware
 
-As part of the [ISH 2023, CLAGE announced](https://www.haustechnikdialog.de/News/27889/Neue-E-Durchlauferhitzer-auf-der-ISH-2023) a new device called **ISX** providing [**REST API**](https://github.com/clage-gmbh/rest_api) by WLAN and **Modbus RTU** by wire.
+* [CLAGE GmbH E-Moduldurchlauferhitzer ISX](https://www.clage.com/de/produkte/e-moduldurchlauferhitzer) providing [**REST API**](https://github.com/clage-gmbh/rest_api) by WLAN and **Modbus RTU** by wire. [Quick guide](https://www.clage.com/de/Mediacenter/ad4cc1fb9b068faecfb70914acc63395/ISX-KA-de-en-fr-nl-pt-es-pl-ru-cs-sk-bg-sr.pdf)
 
-* [ISX in CLAGE Product Guide](https://www.clage.com/de/Mediacenter/b432f34c5a997c8e7c806a895ecc5e25/CLAGE-Produkt-Guide-de.pdf) *page 4 upper left*
-
-CLAGE devices can be combined with plenty other modbus RTU devices within a shared bus and using shared gateways.
+CLAGE devices can be combined with plenty other Modbus RTU devices within a shared bus and using shared gateways.
 
 ## Documentation
 
