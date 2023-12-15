@@ -49,8 +49,8 @@ and there are
 * **analog signals** also known als **registers** that are represented by **16 bits**.
 
 Both types of signals can be **input** or **output**.
-For historical reasons a discrete output (DOUT) on modbus is called a **coil**, because these switching outputs long time ago where used to drive relays or other small inductive loads.
-In the same way discrete inputs (DIN) on modbus are sometimes called **contact**, because these switching inputs long time ago where used to read the state of a physical electrical connection.
+For historical reasons a discrete output (dout) on modbus is called a **coil**, because these switching outputs long time ago where used to drive relays or other small inductive loads.
+In the same way discrete inputs (din) on modbus are sometimes called **contact**, because these switching inputs long time ago where used to read the state of a physical electrical connection.
 In the same way analog inputs and outputs have common historic names:
 
 | signal type | signal direction | short    | bits | access types | function codes | historic names   | memory mapping address |
