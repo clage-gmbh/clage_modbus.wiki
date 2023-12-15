@@ -59,6 +59,34 @@ In the same way analog inputs and outputs have common historic names:
 
 **CAUTION:** Each of the four signal types is numbered separately. So ain 0 and aout 0 are completely independent signals. For each of the four signal types, there may be a signal 0.
 
+Each parameter of a modbus device has one of these four types and a number or ID within this signal types numbering.
+For CLAGE devices these can be found in the [modbus mapping CSV table](../blob/main/src/clage_modbus_mapping.csv).
+
+### Data types
+Beyond the signal types, each parameter can have a data type.
+Parameters of type boolean (1 bit) are represented by a discrete signal type.
+Parameter of other types (e.g. byte or word) are represented by an analog signal, as long as they fit into 16 bits.
+Parameter of larger types are represented by consecutive analog signals (also called registers).
+
+CLAGE devices do operate with types as defined in ISO/IEC 14882:
+
+| short | ISO/IEC name | signing  | bits | number of modbus signals/registers           |
+| ----- | ------------ | -------- | ---- | -------------------------------------------- |
+| bool  | bool         | -        |  1   | one coil or contact, discrete signal         |
+|  u8   | uint8_t      | unsigned |  8   | lower 8 bits of a analog signal or register  |
+|  u16  | uint16_t     | unsigned |  16  | all 16 bits of a analog signal or register   |
+|  u32  | uint32_t     | unsigned |  32  | two consecutive analog signals or registers  |
+|  u64  | uint64_t     | unsigned |  64  | four consecutive analog signals or registers |
+| float | float        | signed   |  32  | two consecutive analog signals or registers  |
+|  i8   | int8_t       | signed   |  8   | lower 8 bits of a analog signal or register  |
+|  i16  | int16_t      | signed   |  16  | all 16 bits of a analog signal or register   |
+|  i32  | int32_t      | signed   |  32  | two consecutive analog signals or registers  |
+|  i64  | int64_t      | signed   |  64  | four consecutive analog signals or registers |
+
+Each parameter of a modbus device has one of these types and a number or ID within this signal types numbering of the first or only register used.
+Parameter that need to be represented by more than one modbus signal, are represented by consecutive registers.
+For CLAGE devices these can be found in the [parameter CSV table](../blob/main/src/clage_param.csv).
+
 ## Wiring
 
 * Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
