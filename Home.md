@@ -61,16 +61,16 @@ In the same way analog inputs and outputs have common historic names:
 | analog      | input            | **ain**  | 16   | read only    | 04             | input register   | 30001                  |
 
 **CAUTION:** Each of the four signal types is numbered separately. So `ain 0` and `aout 0` are completely independent signals.
-For each of the four signal types, there may be a signal 0 (`din 0`, `dout 0`, `ain 0`, `aout 0`).
+For each of the four signal types, there may be an independent signal 0 (`din 0`, `dout 0`, `ain 0`, `aout 0`).
 
-Each parameter of a modbus device has one of these four types and a number or ID within this signal types numbering (0 - 9999).
-For CLAGE devices these can be found in the [modbus mapping CSV table](../blob/main/src/clage_modbus_mapping.csv).
+Each signal of a modbus device has one of these four types and a number or ID within this signal types numbering (0 - 9999).
+For CLAGE devices these signal types and IDs can be found in the [modbus mapping CSV table](../blob/main/src/clage_modbus_mapping.csv).
 
 For historical reasons the four signal types are sometimes "mapped" into a common memory space.
 Therefore each of the signal types has a starting and ending address in this memory space.
 That is the reason why there can be only 10000 of each signal type (0 - 9999).
 
-To keep thing as simple as possible, here we identify each signal by its signal type short (din, dout, ain, aout) and its ID (0 - 9999) without using outdated memory addressing or signal usage for coils or contacts.
+To keep thing as simple as possible, here we identify each signal by its signal type short (din, dout, ain, aout) and its ID (0 - 9999) without using outdated memory addressing or signal usages for coils or contacts.
 As an example `aout 14` is what historically was the _holding register_ at the memory address 40015 accessed by function codes 03, 06 and 16.
 In the same way `dout 27` is what historically was the _coil_ at the memory address 28 accessed by function codes 01, 05 and 15.
 
