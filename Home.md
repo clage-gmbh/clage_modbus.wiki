@@ -164,6 +164,22 @@ Assuming the serial adapter to be `COM1` the current temperature setting can be 
 * `-t4` Read 16 bit analog out (holding register) as decimal value
 * `COM1` Using USB to UART EIA-485 adapter connected to first COM port
 
+Using `clage_modbus.py`:
+
+`clage_modbus.py -s 97 -r temp_setpoint_C10 -u COM1`
+* `-s 97` Connecting modbus server ID 97
+* `-r temp_setpoint_C10` Read temperature setpoint (implies type uint16_t on first aout)
+* `-u COM1`  Using USB to UART EIA-485 adapter connected to first COM port
+
+Same on POSIX system (e.g. linux):
+
+`clage_modbus.py -s 97 -r temp_setpoint_C10 -u /dev/ttyUSB0`
+
+Using a modbus RTU to modbus TCP gateway connected to `192.168.5.160`:
+
+`clage_modbus.py -s 97 -r temp_setpoint_C10 -i 192.168.5.160`
+* `-i 192.168.5.160` Using modbus TCP on gateway on IP address 192.168.5.160 (default port 502)
+
 ## License
 
 Copyright 2023 CLAGE GmbH, Germany
