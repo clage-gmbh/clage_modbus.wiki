@@ -148,6 +148,22 @@ This can be done by a PC with
 
 For test an demonstration CLAGE is providing a python script,  see [[clage_modbus.py]]
 
+### Examples
+Assuming a CLAGE instant water heater with S/N xxxxxx-xxxx`97` connected to a EIA-485 serial adapter to a PC.
+Assuming the serial adapter to be `COM1` the current temperature setting can be read using the common modbus RTU tool `mbpoll` by:
+
+`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 COM1`
+* `-m rtu` using modbus RTU as protocol
+* `-b19200` using 19200 baud
+* `-d8` using 8 bits of data
+* `-s1` using 1 bit to stop
+* `-P none` using no parity
+* `-F` RS-485 mode (/RTS on (0) when sending; depends on the adapter used)
+* `-a97` Connecting modbus server ID 97
+* `-r1` Reading first register (counted from 1 not 0 !!!)
+* `-t4` Read 16 bit analog out (holding register) as decimal value
+* `COM1` Using USB to UART EIA-485 adapter connected to first COM port
+
 ## License
 
 Copyright 2023 CLAGE GmbH, Germany
