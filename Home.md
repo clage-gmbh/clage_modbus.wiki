@@ -149,8 +149,8 @@ This can be done by a PC with
 For test an demonstration CLAGE is providing a python script,  see [[clage_modbus.py]]
 
 ### Examples
-Assuming a CLAGE instant water heater with S/N xxxxxx-xxxx`97` connected to a EIA-485 serial adapter to a PC.
-Assuming the serial adapter to be `COM1` the current temperature setting can be read using the common modbus RTU tool `mbpoll` by:
+Assuming a CLAGE instant water heater with S/N xxxxxx-xxxx**`97`** connected to a EIA-485 serial adapter to a PC.
+Assuming the serial adapter to be **`COM1`** the current temperature setting e.g. can be read using the common modbus RTU tool **`mbpoll`** by:
 
 `mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 COM1`
 * `-m rtu` using modbus RTU as protocol
@@ -164,21 +164,43 @@ Assuming the serial adapter to be `COM1` the current temperature setting can be 
 * `-t4` Read 16 bit analog out (holding register) as decimal value
 * `COM1` Using USB to UART EIA-485 adapter connected to first COM port
 
-Using `clage_modbus.py`:
+Using **`clage_modbus.py`**:
 
 `clage_modbus.py -s 97 -r temp_setpoint_C10 -u COM1`
 * `-s 97` Connecting modbus server ID 97
 * `-r temp_setpoint_C10` Read temperature setpoint (implies type uint16_t on first aout)
 * `-u COM1`  Using USB to UART EIA-485 adapter connected to first COM port
 
-Same on POSIX system (e.g. linux):
+Same on **POSIX** system (e.g. **linux**):
 
 `clage_modbus.py -s 97 -r temp_setpoint_C10 -u /dev/ttyUSB0`
 
-Using a modbus RTU to modbus TCP gateway connected to `192.168.5.160`:
+Using a modbus RTU to **modbus TCP gateway** connected to `192.168.5.160`:
 
 `clage_modbus.py -s 97 -r temp_setpoint_C10 -i 192.168.5.160`
 * `-i 192.168.5.160` Using modbus TCP on gateway on IP address 192.168.5.160 (default port 502)
+
+Using mbpoll to **set** the temperature **setpoint** to 34,5 °C:
+
+`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 /dev/ttyUSB_mod 345`
+
+Same using **`clage_modbus.py`**:
+
+`clage_modbus.py -s 97 -w temp_setpoint_C10=34.5 -u COM1`
+
+Same using **`clage_modbus.py`** via **Gateway**:
+
+`clage_modbus.py -s 97 -w temp_setpoint_C10=34.5 -i 192.168.5.160`
+
+Read **intake** and **outtake** temperature measurement:
+
+`clage_modbus.py -s 97 -r temp_in_C10 -r temp_out_C10 -u COM1`
+
+Same using **`mbpoll`**:
+
+`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t3 -c2 COM1`
+* `-t3` Request read only 16 bit input register
+* `-c2` Request two consecutive registers (intake and outtake)
 
 ## License
 
