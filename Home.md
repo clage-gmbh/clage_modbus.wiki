@@ -238,7 +238,7 @@ For details on selected systems see [[systems]].
 
 ### Open Systems
 
-* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/)
+* **[Home Assistant](https://www.home-assistant.io/):** [Configuring modbus communication](https://www.home-assistant.io/integrations/modbus/) see [[systems#home-assistant]]
 * **[ioBroker](https://www.iobroker.net/):** [Adapter – Modbus](https://www.iobroker.net/docu/index-258.htm)
 * **[openHAB](https://www.openhab.org):** [Modbus Binding](https://www.openhab.org/addons/bindings/modbus/)
 * **[Node-RED](https://nodered.org):** [node-red-contrib-modbus](https://flows.nodered.org/node/node-red-contrib-modbus)
@@ -272,7 +272,7 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * **[SmartThings](https://www.smartthings.com/):**
 -->
 
-### Platforms
+### Corporate Platforms
 
 Due to their business models, the three major platforms for voice control (Amazon Alexa, Google Assistant, Apple Siri) do not allow the integration of devices via free and open interfaces.
 Therefore, the integration must be carried out via a system that pays the required fees.
