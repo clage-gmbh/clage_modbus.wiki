@@ -23,7 +23,12 @@ Each entity of data can be accessed by:
 
 ### Quickstart
 * Open your `configuration.yaml` with your File editor Add-on.
-* Copy and paste the example t.b.c.
+* Copy and paste [the YAML code example](../blob/main/example/homeassistant/configuration.yaml)
+* Change the host name or IP address to fit for your gateway.
+* Change the slave ID to fit for your ISX setting.
+* Let your configuration check.
+* Restart your Home Assistant
+* Go to devices and entity and search for `clage`
 
 ### In Detail
 t.b.c.
