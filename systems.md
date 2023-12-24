@@ -8,7 +8,22 @@ It is
 * Can be accessed local or remote
 * May or may not use third party cloud services
 * Is providing [modbus](https://www.home-assistant.io/integrations/modbus/) and a large number of other interfaces
-* Can be purchased as a [ready-made, preconfigured device](https://www.home-assistant.io/yellow/) or, if required, operated on hardware of your own choosing
+* Can be purchased as a [ready-made, preconfigured device](https://www.home-assistant.io/green/) or, if required, operated on hardware of your choice.
 * Commercial services via clouds can be purchased separately if required via [Home Assistant Cloud](https://www.home-assistant.io/cloud/):
   * [Amazon Alexa](https://www.home-assistant.io/integrations/alexa/)
   * [Google Assistant](https://www.home-assistant.io/integrations/google_assistant/)
+
+## Integration
+The most practical way to integrate some Modbus RTU devices in Home Assistant is using a Modbus RTU to Modbus TCP Gateway.
+You can plan the route of the bus cable independently of other infrastructure and connect it to an existing LAN at any location.
+Each entity of data can be accessed by:
+* Hostname or IP address of the gateway
+* Server/Slave Address of the device (for CLAGE ISX these are the last two digits of the S/N or 100 if '00')
+* Type and ID of the modbus register.
+
+### Quickstart
+* Open your `configuration.yaml` with your File editor Add-on.
+* Copy and paste the example t.b.c.
+
+### In Detail
+t.b.c.
