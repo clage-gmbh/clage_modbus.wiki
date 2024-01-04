@@ -70,7 +70,7 @@ For historical reasons the four signal types are sometimes "mapped" into a commo
 Therefore each of the signal types has a starting and ending address in this memory space.
 That is the reason why there can be only 10000 of each signal type (0 - 9999).
 
-To keep thing as simple as possible, here we identify each signal by its signal type short (din, dout, ain, aout) and its ID (0 - 9999) without using outdated memory addressing or signal usages for coils or contacts.
+To keep things as simple as possible, here we identify each signal by its signal type short (din, dout, ain, aout) and its ID (0 - 9999) without using outdated memory addressing or signal usages for coils or contacts.
 As an example `aout 14` is what historically was the _holding register_ at the memory address 40015 accessed by function codes 03, 06 and 16.
 In the same way `dout 27` is what historically was the _coil_ at the memory address 28 accessed by function codes 01, 05 and 15.
 
