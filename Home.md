@@ -13,7 +13,7 @@ High reliability combined with a minimum installation effort and optimum economy
 
 ## Hardware
 
-* [CLAGE GmbH E-Moduldurchlauferhitzer ISX](https://www.clage.com/de/produkte/e-moduldurchlauferhitzer) providing [**REST API**](https://github.com/clage-gmbh/rest_api) by WLAN and **Modbus RTU** by wire. [Quick guide](https://www.clage.com/de/Mediacenter/ad4cc1fb9b068faecfb70914acc63395/ISX-KA-de-en-fr-nl-pt-es-pl-ru-cs-sk-bg-sr.pdf)
+* [CLAGE GmbH E-Moduldurchlauferhitzer ISX](https://www.clage.com/de/produkte/e-moduldurchlauferhitzer/isx) providing [**REST API**](https://github.com/clage-gmbh/rest_api) by WLAN and **Modbus RTU** by wire. [Quick guide](https://www.clage.com/de/Mediacenter/ad4cc1fb9b068faecfb70914acc63395/ISX-KA-de-en-fr-nl-pt-es-pl-ru-cs-sk-bg-sr.pdf)
 
 CLAGE devices can be combined with plenty other Modbus RTU devices within a shared bus and using shared gateways.
 
