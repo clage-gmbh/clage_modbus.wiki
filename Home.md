@@ -21,6 +21,10 @@ CLAGE devices can be combined with plenty other Modbus RTU devices within a shar
 
 The REST API documentation can be found in [clage-gmbh/rest_api](https://github.com/clage-gmbh/rest_api).
 
+A CSV table combining all parameters attributes with header including function codes and old naming.
+
+* [Combined CSV table](../blob/main/src/clage_modbus_tab.csv)
+
 The **mapping** of the device parameters **to the modbus register** addresses/IDs (0 - 9999) is provided as a
 
 * [CSV table](../blob/main/src/clage_modbus_mapping.csv) or alternatively
