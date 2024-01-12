@@ -25,6 +25,9 @@ A CSV table combining all parameters attributes with header including function c
 
 * [Combined CSV table](../blob/main/src/clage_modbus_tab.csv)
 
+Strings are currently not supported.
+For application it is recommended to identify parameters by name and use the tables for runtime mapping to Modbus RTU.
+It is not recommended to manually create hard coded copies of this table.
 The **mapping** of the device parameters **to the modbus register** addresses/IDs (0 - 9999) is provided as a
 
 * [CSV table](../blob/main/src/clage_modbus_mapping.csv) or alternatively
