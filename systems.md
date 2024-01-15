@@ -33,8 +33,16 @@ Each entity of data can be accessed by:
 * Click in Entities and the settings &#9881; to adjust the friendly name, icon etc.
 * Integrate the new entities in your favorite dashboards.
 
-### In Detail
+<!--
+### By Jinja Template
+It you plan to integrate a bunch of devices it is better to use a Jinja Template to create the modbus integration inside of `configuration.yaml`.
+Therefore we need to create a directory called `custom_templates` inside of the configuration directory.
+This can be done using the `File editor` Add-on or from command line (e.g. by `ssh`).
+Kopie the [clage_iwh.yaml](../blob/main/homeassistant/custom_templates/clage_iwh.yaml) into this directory.
+
 t.b.c.
+-->
+
 
 ## Usage
 ### RGB Bulb for operation state
