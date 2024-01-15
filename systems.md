@@ -22,13 +22,16 @@ Each entity of data can be accessed by:
 * Type and ID of the modbus register.
 
 ### Quickstart
-* Open your `configuration.yaml` with your File editor Add-on.
+* Open your `configuration.yaml` with your `File editor` Add-on.
 * Copy and paste [the YAML code example](../blob/main/example/homeassistant/configuration.yaml)
-* Change the host name or IP address to fit for your gateway.
-* Change the slave ID to fit for your ISX setting.
-* Let your configuration check.
+* Change the host name or **IP address** to fit for your gateway.
+* Change all the **slave IDs** to fit for your ISX setting.
+* If using several devices do adjust the **unique_id** entries to stay unique.
+* Let your configuration check from the `developer tools` `YAML`
 * Restart your Home Assistant
-* Go to devices and entity and search for `clage`
+* Go to `Settings`, `Devices & services`, tab `Entities` and search for `clage`
+* Click in Entities and the settings &#9881; to adjust the friendly name, icon etc.
+* Integrate the new entities in your favorite dashboards.
 
 ### In Detail
 t.b.c.
