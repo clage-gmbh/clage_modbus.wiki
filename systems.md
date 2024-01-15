@@ -38,7 +38,7 @@ t.b.c.
 
 ## Usage
 ### RGB Bulb for operation state
-A simple usage of the parameters of an instantaneous water heater (IWH), is to visualize the current operating state by using an &#128997;&#129001;&#128998; bulb.
+A simple usage of the parameters of an instantaneous water heater (IWH), is to visualize the current operating state by using an &#128997;&#129001;&#128998; **&#128161;**.
 This can be easily done, using an automation blueprint.
 * `Settings`, `Automations & scenes`, tab `Blueprints`, button `IMPORT BLUEPRINT`
 * enter URL `https://github.com/clage-gmbh/clage_modbus/blob/main/homeassistant/blueprint/rgb_bulb_by_iwh.yaml`
