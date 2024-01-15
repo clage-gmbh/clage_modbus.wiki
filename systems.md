@@ -23,7 +23,7 @@ Each entity of data can be accessed by:
 
 ### Quickstart
 * Open your `configuration.yaml` with your `File editor` Add-on.
-* Copy and paste [the YAML code example](../blob/main/example/homeassistant/configuration.yaml)
+* Copy and paste [the YAML code example](../blob/main/homeassistant/configuration.yaml)
 * Change the **host name** or **IP address** to fit for your modbus TCP **gateway**.
 * Change all the **slave IDs** to fit for your ISX setting.
 * If using several devices do adjust the **unique_id** entries to stay unique.
