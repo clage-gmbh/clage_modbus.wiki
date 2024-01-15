@@ -35,3 +35,14 @@ Each entity of data can be accessed by:
 
 ### In Detail
 t.b.c.
+
+## Usage
+### RGB Bulb
+A simple example to use the parameters, is to visualize the operating state using an RGB bulb.
+This can be easily done, using an automation blueprint.
+* `Settings`, `Automations & scenes`, tab `Blueprints`, button `IMPORT BLUEPRINT`
+* enter URL `https://github.com/clage-gmbh/clage_modbus/blob/main/homeassistant/blueprint/rgb_bulb_by_iwh.yaml`
+* click `RGB bulb controlled by IWH` and enter entities to be used:
+  * Temperature setting of IWH device
+  * Flow sensor of IWH device
+  * RGB light entity to control
