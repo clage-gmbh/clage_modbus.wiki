@@ -37,8 +37,8 @@ Each entity of data can be accessed by:
 t.b.c.
 
 ## Usage
-### RGB Bulb
-A simple example to use the parameters of a instantaneous water heater (IWH), is to visualize the operating state by using an ![#f03c15](https://placehold.co/5x10/f03c15/f03c15.png)![#c5f015](https://placehold.co/5x10/c5f015/c5f015.png)![#1589F0](https://placehold.co/5x10/1589F0/1589F0.png) bulb.
+### RGB Bulb for operation state
+A simple usage of the parameters of an instantaneous water heater (IWH), is to visualize the current operating state by using an &#128997;&#129001;&#128998; bulb.
 This can be easily done, using an automation blueprint.
 * `Settings`, `Automations & scenes`, tab `Blueprints`, button `IMPORT BLUEPRINT`
 * enter URL `https://github.com/clage-gmbh/clage_modbus/blob/main/homeassistant/blueprint/rgb_bulb_by_iwh.yaml`
