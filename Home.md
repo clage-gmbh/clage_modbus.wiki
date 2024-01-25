@@ -257,7 +257,6 @@ They offer the freedom of a manufacturer-independent solution without market res
 They were developed for building automation and not as a business model.
 Most can be operated on readily available hardware such as the Raspberry Pi available from inexpensive [DIY module](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) to [EN 50022 modules](https://revolutionpi.com/shop/de/revpi-core-se) for DIN rail mounting.
 In some cases there are providers of preconfigured systems (ready to run servers) e.g.:
-* [Home Assistant Yellow](https://www.home-assistant.io/yellow)
 * [Home Assistant Green](https://www.home-assistant.io/green)
 * [DSGW-210-x-1](https://www.dusuniot.com/landing-pages/openhab-home-automation-gateway/) an openHAB server by Dusun IoT, Hangzhou, Zhejiang, China with branches in US, HK and VN
 
