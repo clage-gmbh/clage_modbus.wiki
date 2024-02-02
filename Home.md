@@ -117,7 +117,15 @@ For CLAGE devices these can be found in the [parameter CSV table](../blob/main/s
 * Like any other EIA-485 the two data lines shall be connected by one pair of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
 * The wiring should preferably be done with a YCYM 2x2x0,8 or J-Y(St)Y 2x2x0,8 cable.
 * Using the **correct cable quality** according to **DIN VDE 0829 part 522** or **DIN EN 50090-5-2**, the wire can be routed directly together with the power supply cables.
-* CLAGE devices do not provide any internal termination.
+* Usual YCYM 2x2x0.8 cable for data communication has two twisted pairs
+  * red and black used for A+ and B- signal of the EIA-485
+  * white and yellow optionally used for DC, but not needed for CLAGE devices
+* CLAGE devices do not provide any internal termination
+* CLAGE devices do provide (from left to right):
+  * 485 B- (most common black)
+  * 485 A+ (most common red)
+  * Ground (optional to loop through)
+  * Not connected (optional to loop through)
 * The bus shall be **terminated on both sides** by a single 120 &#8486; resistor or a correct bias network with termination.
 * CLAGE devices can be mixed with other modbus RTU devices on the same bus.
   * Each device needs to be set to a unique modbus server ID in the range of 1 to 247.
