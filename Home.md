@@ -281,6 +281,7 @@ In some cases there are providers of preconfigured systems (ready to run servers
 * **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
 * **[APPMODULE KNX-IP-Router](https://bab-technologie.com/appmodule):** using [MODBUS TCP Connect](https://www.bab-appmarket.de/de/modbus-tcp-connect.html)
 * **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** seit Update 4.12 mit Modbus-Baustein
+* **[Gira X1](https://partner.gira.de/systeme/knx-system/knx-produkte/server/x1.html):** mit [Logikbaustein Modbus-Schnittstelle](https://partner.gira.de/service/download/index.html?type=D&id=4488)
 * **[iRidium gateway](https://58iridi.com/homekit/):** *not yet available*
 * t.b.c.
 
