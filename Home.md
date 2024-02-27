@@ -291,15 +291,18 @@ In some cases there are providers of preconfigured systems (ready to run servers
 
 ### Corporate Platforms
 
-Due to their business models, the three major platforms for voice control (Amazon Alexa, Google Assistant, Apple Siri) do not allow the integration of devices via free and open interfaces.
+Due to their business models, the three major platforms for voice control (Amazon Alexa, Google Assistant, Apple Siri) do not allow the direct integration of devices via free and open interfaces.
 Therefore, the integration must be carried out via a system that pays the required fees.
-This can be done in two ways.
+This can be done in different ways:
 * Many proprietary systems offer open or free interfaces and platform connections that are funded through device costs or fees.
   * **[Amazon Alexa](https://alexa.amazon.com)**:
     * **[myHomeControl Skill](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)**
     * **[Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K)** see [Amazon Echo (Alexa) integration~(https://openrb.com/amazon-echo-alexa-integration/)
   * **[Google Assistant](https://assistant.google.com)**:
     * **[iRidium gateway](https://58iridi.com/homekit/)**
+
+* Some proprietary systems do offer interfacing to cloud based voice control by dedicated devised.
+  * ** [Gira S1](https://www.gira.de/produkte/smart-home/gira-s1)
 
 * Some open systems do provide platform connection that is funded by fee.
   * **[Amazon Alexa](https://alexa.amazon.com)**:
