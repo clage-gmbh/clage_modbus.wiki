@@ -273,16 +273,15 @@ In some cases there are providers of preconfigured systems (ready to run servers
 
 ### [Proprietary](https://en.wikipedia.org/wiki/Proprietary_software) or [Commercial](https://en.wikipedia.org/wiki/Commercial_software)
 
-* **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
+* **[Gira X1](https://partner.gira.de/systeme/knx-system/knx-produkte/server/x1.html):** using [Logic module Modbus interface](https://partner.gira.de/service/download/index.html?type=D&id=4488)
+* **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** since firmware update 4.12 the Modbus module is included
 * **[EisBaer SCADA](https://www.busbaer.de/en):** [Modbus-Master](https://www.busbaer.de/de/news?story=269882)
+* **[homematic IP](https://homematic-ip.com):** using CCU3 and [RedMatic](https://github.com/rdmtc/RedMatic)
 * **[myHomeControl](https://www.myhomecontrol.ch):** Licenses for [Modbus TCP](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbustcp/) or [RTU](https://www.myhomecontrol.ch/produkt/myhomecontrol-lizenzoption-modbusrtu/)
 * **[LogicMachine](https://openrb.com/):** [LM Modbus profile description](https://openrb.com/docs/modbus.htm)
 * **[IP-Symcon](https://www.symcon.de):** [Modbus RTU/TCP](https://www.symcon.de/de/service/dokumentation/modulreferenz/modbus-rtu-tcp/)
 * **[IFTTT](https://ifttt.com/plans):** by [Timberwolf Server](https://ifttt.com/timberwolf_server/actions/switch_on)
 * **[APPMODULE KNX-IP-Router](https://bab-technologie.com/appmodule):** using [MODBUS TCP Connect](https://www.bab-appmarket.de/de/modbus-tcp-connect.html)
-* **[Gira HomeServer](https://partner.gira.de/systeme/knx-system/knx-produkte/server/homeserver.html):** since firmware update 4.12 the Modbus module is included
-* **[Gira X1](https://partner.gira.de/systeme/knx-system/knx-produkte/server/x1.html):** using [Logic module Modbus interface](https://partner.gira.de/service/download/index.html?type=D&id=4488)
-* **[iRidium gateway](https://58iridi.com/homekit/):** *not yet available*
 * t.b.c.
 
 <!-- Platforms in question:
