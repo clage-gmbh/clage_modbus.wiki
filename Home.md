@@ -128,10 +128,10 @@ Example of five devices connected to a gateway connection all devices to a LAN.
   * white and yellow optionally used for DC, but not needed for CLAGE devices
 * CLAGE devices do not provide any internal termination
 * CLAGE devices do provide (from left to right):
-  * VBUS (not connected optional to loop through)
-  * Ground (optional to loop through)
-  * 485 A+ (most common red)
-  * 485 B- (most common black)
+  * VBUS (most common red; not connected optional to loop through)
+  * Ground (most common black)
+  * 485 A+ (most common white)
+  * 485 B- (most common yellow)
 
 ![Wiring Diagram](https://raw.githubusercontent.com/clage-gmbh/clage_modbus/main/doc/isx_anschluss_cad.svg?sanitize=true)
 
