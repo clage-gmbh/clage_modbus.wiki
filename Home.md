@@ -113,6 +113,8 @@ For CLAGE devices these can be found in the [parameter CSV table](../blob/main/s
 
 ## Wiring
 
+![Wiring Diagram](doc/modbus_verkabelung_en.svg)
+
 * Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
 * Like any other EIA-485 the two data lines shall be connected by one pair of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
 * The wiring should preferably be done with a YCYM 2x2x0,8 or J-Y(St)Y 2x2x0,8 cable.
