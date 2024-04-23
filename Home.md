@@ -113,7 +113,9 @@ For CLAGE devices these can be found in the [parameter CSV table](../blob/main/s
 
 ## Wiring
 
-![Wiring Diagram](doc/modbus_verkabelung_en.svg)
+![Wiring Diagram](https://raw.githubusercontent.com/clage-gmbh/clage_modbus/main/doc/modbus_verkabelung_en.svg?sanitize=true)
+
+Example of five devices connected to a gateway connection all devices to a LAN.
 
 * Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
 * Like any other EIA-485 the two data lines shall be connected by one pair of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
@@ -126,10 +128,13 @@ For CLAGE devices these can be found in the [parameter CSV table](../blob/main/s
   * white and yellow optionally used for DC, but not needed for CLAGE devices
 * CLAGE devices do not provide any internal termination
 * CLAGE devices do provide (from left to right):
-  * 485 B- (most common black)
-  * 485 A+ (most common red)
+  * VBUS (not connected optional to loop through)
   * Ground (optional to loop through)
-  * Not connected (optional to loop through)
+  * 485 A+ (most common red)
+  * 485 B- (most common black)
+
+![Wiring Diagram](https://raw.githubusercontent.com/clage-gmbh/clage_modbus/main/doc/isx_anschluss_cad.svg?sanitize=true)
+
 * The bus shall be **terminated on both sides** by a single 120 &#8486; resistor or a correct bias network with termination.
 * CLAGE devices can be mixed with other modbus RTU devices on the same bus.
   * Each device needs to be set to a unique modbus server ID in the range of 1 to 247.
