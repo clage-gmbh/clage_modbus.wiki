@@ -124,8 +124,9 @@ Example of five devices connected to a gateway connection all devices to a LAN.
 * Do not mix different application on different pairs of the same cable.
 * Using the **correct cable quality** according to **DIN VDE 0829 part 522** or **DIN EN 50090-5-2**, the wire can be routed directly together with the power supply cables.
 * Usual YCYM 2x2x0.8 cable for data communication has two twisted pairs
-  * red and black used for A+ and B- signal of the EIA-485
-  * white and yellow optionally used for DC, but not needed for CLAGE devices
+  * white and yellow used for A+ and B- signal of the EIA-485
+  * black for ground and 
+  * red optionally used for DC, but not needed for CLAGE devices
 * CLAGE devices do not provide any internal termination
 * CLAGE devices do provide (from left to right):
   * VBUS (most common red; not connected optional to loop through)
