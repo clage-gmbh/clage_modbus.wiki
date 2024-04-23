@@ -161,7 +161,7 @@ This leads to interference-free wired networking with optimum economy and higher
 Each CLAGE instant water heater can be controlled in the same way as known from any existing modbus devices.
 Control parameters are therefore mapped to modbus registers:
 
-* [CSV table](../blob/main/src/clage_modbus_mapping.csv) and a
+* [CSV table](../blob/main/src/clage_modbus_tab.csv) and a
 * [Python map](../blob/main/src/clage_modbus_mapping.py)
 
 Any device capable of making modbus client requests can be configured to read and write water heater parameters.
