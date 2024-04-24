@@ -153,6 +153,10 @@ This allows the control of several devices on the RTU bus via a single gateway f
 
 ### Grouping and Gateways
 
+![Wiring Diagram](https://raw.githubusercontent.com/clage-gmbh/clage_modbus/main/doc/isx_groups.svg?sanitize=true)
+
+Grouping of devices takes advantage of Modbus and LAN for economical networking.
+
 If more then 31 devices are to be networked, do form groups of fewer than 32 devices.
 Each group can be connected by a gateway to the local network (LAN).
 This allows the routing of the bus cables to be adapted to the structure of the building, while at the same time limiting the number of devices per bus.
