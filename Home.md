@@ -146,18 +146,6 @@ Example of five devices connected to a gateway connecting all devices to a LAN.
 Like any other RTU Modbus RTU device, CLAGE instant water heaters may be connected to a bus that is connected to a modbus RTU/TCP gateway.
 This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [[clage_modbus.py]] option `-i`  or `--ip_addr`).
 
-Combining modbus RTU bus topology with gateways to LAN allows the advantages of both concepts to be used:
-
-* A single wire can be installed to connect several devices.
-* The wire may be routed directly together with the power supply cables.
-* Such buses can be connected at any point to a LAN using a single gateway per bus (not per device).
-
-With this concept one can connect plenty devices distributed over a huge building with minimum costs and installation effort.
-No [star network](https://en.wikipedia.org/wiki/Star_network) or separated wire channels are needed.
-This leads to interference-free wired networking with optimum economy and higher reliability than any radio interface.
-
-> **Hint**: Behind the RTU/TCP modbus gateway the water heating devices can be controlled by [**Modbus TCP**](https://en.wikipedia.org/wiki/Modbus#Modbus_TCP_frame_format) only. There is no REST API as provided over WLAN and thus the smartphone APP will not work with that.
-
 ### Grouping
 
 If more then 31 devices are to be networked, do form groups of fewer than 32 devices.
@@ -169,6 +157,18 @@ The building control can later address any number of devices using
 * the **IP address** of the respective gateway and
 * the **modbus ID** of the instantaneous water heater
 connected behind the gateway.
+
+Combining modbus RTU bus topology with gateways to LAN allows the advantages of both concepts to be used:
+
+* A single wire can be installed to connect several devices.
+* The wire may be routed directly together with the power supply cables.
+* Such buses can be connected at any point to a LAN using a single gateway per bus (not per device).
+
+With this concept one can connect plenty devices distributed over a huge building with minimum costs and installation effort.
+No [star network](https://en.wikipedia.org/wiki/Star_network) or separated wire channels are needed.
+This leads to interference-free wired networking with optimum economy and higher reliability than any radio interface.
+
+> **Hint**: Behind the RTU/TCP modbus gateway the water heating devices can be controlled by [**Modbus TCP**](https://en.wikipedia.org/wiki/Modbus#Modbus_TCP_frame_format) only. There is no REST API as provided over WLAN and thus the smartphone APP will not work with that.
 
 ## Usage
 
