@@ -124,6 +124,7 @@ Example of five devices connected to a gateway connecting all devices to a LAN.
 * Like any other EIA-485 the two data lines shall be connected by **one pair** of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
 * If using same type of cable for Modbus and any others (e.g. KNX, BACnet, DMX512, ...) do use different colors, to clearly distinguish between different applications (e.g. green for KNX and violet for Modbus).
 * Do not mix different application on different pairs of the same cable.
+* Do not connect more than 32 devices on a single bus cable. If more devices are to be networked, form groups of fewer than 32 devices, each of which is connected to the LAN with a gateway (see grouping below).
 * Usual YCYM 2x2x0.8 cable for data communication has two twisted pairs
   * white and yellow used for A+ and B- signal of the EIA-485
   * black for ground and red optionally used for DC, but not needed and not connected inside of CLAGE devices
@@ -156,6 +157,18 @@ No [star network](https://en.wikipedia.org/wiki/Star_network) or separated wire 
 This leads to interference-free wired networking with optimum economy and higher reliability than any radio interface.
 
 > **Hint**: Behind the RTU/TCP modbus gateway the water heating devices can be controlled by [**Modbus TCP**](https://en.wikipedia.org/wiki/Modbus#Modbus_TCP_frame_format) only. There is no REST API as provided over WLAN and thus the smartphone APP will not work with that.
+
+### Grouping
+
+If more then 31 devices are to be networked, do form groups of fewer than 32 devices.
+Each group can be connected by a gateway to the local network (LAN).
+This allows the routing of the bus cables to be adapted to the structure of the building, while at the same time limiting the number of devices per bus.
+Since the devices are preconfigured at the factory with the last two digits as the bus ID, buses can easily be installed without prior configuration.
+You just have to make sure that no two devices with the same two final digits of the serial number are connected to one bus cable.
+The building control can later address any number of devices using
+* the **IP address** of the respective gateway and
+* the **modbus ID** of the instantaneous water heater
+connected behind the gateway.
 
 ## Usage
 
