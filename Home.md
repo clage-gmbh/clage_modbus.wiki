@@ -115,7 +115,7 @@ For CLAGE devices these can be found in the [parameter CSV table](../blob/main/s
 
 ![Wiring Diagram](https://raw.githubusercontent.com/clage-gmbh/clage_modbus/main/doc/modbus_verkabelung_en.svg?sanitize=true)
 
-Example of five devices connected to a gateway connection all devices to a LAN.
+Example of five devices connected to a gateway connecting all devices to a LAN.
 
 * Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
 * Like any other EIA-485 the two data lines shall be connected by one pair of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
