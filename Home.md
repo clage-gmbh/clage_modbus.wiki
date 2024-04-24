@@ -125,7 +125,7 @@ Example of five devices connected to a gateway connecting all devices to a LAN.
 * The wiring should preferably be done with a [YCYM 2x2x0,8](https://www.google.com/search?q=YCYM+2x2x0%2C8) or similar cable.
 * Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus) way.
 * Do **never branch** a bus cable.
-* Like any other EIA-485 the two data lines shall be connected by **one pair** of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
+* Like any other EIA-485 the two data lines shall be connected by **one pair** of a [**Twisted-Pair**-Kabel](https://en.wikipedia.org/wiki/Twisted_pair).
 * Do never mix wires of different pairs.
 * If using same type of cable for Modbus and any others (e.g. KNX, BACnet, DMX512, ...) do use **different colors**, to clearly distinguish between different applications (e.g. green for KNX and violet for Modbus).
 * Do not mix different application on different pairs of the same cable.
