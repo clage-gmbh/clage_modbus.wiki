@@ -117,15 +117,16 @@ For CLAGE devices these can be found in the [parameter CSV table](../blob/main/s
 
 Example of five devices connected to a gateway connecting all devices to a LAN.
 
-* Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus).
-* Like any other EIA-485 the two data lines shall be connected by one pair of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
-* The wiring should preferably be done with a YCYM 2x2x0,8 cable.
+* Follow your local regulations for all installations.
+* Cables and wires that have a voltage strength of at least 2 kV AC voltage according to **DIN VDE 0829 part 522** or **DIN EN 50090-5-2** may be laid without any distance to the power supply lines (230/400 V) in accordance with **DIN EN 50090-2-2/A1** (VDE 0829-2-2/A1).
+* The wiring should preferably be done with a YCYM 2x2x0,8 or similar cable.
+* Like for any other [EIA-485](https://en.wikipedia.org/wiki/RS-485) (RS-485) bus, multiple devices shall be connected to a network in a **linear**, [multidrop bus](https://en.wikipedia.org/wiki/Multidrop_bus) way.
+* Like any other EIA-485 the two data lines shall be connected by **one pair** of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
 * If using same type of cable for Modbus and any others (e.g. KNX, BACnet, DMX512, ...) do use different colors, to clearly distinguish between different applications (e.g. green for KNX and violet for Modbus).
 * Do not mix different application on different pairs of the same cable.
-* Using the **correct cable quality** according to **DIN VDE 0829 part 522** or **DIN EN 50090-5-2**, the wire can be routed directly together with the power supply cables.
 * Usual YCYM 2x2x0.8 cable for data communication has two twisted pairs
   * white and yellow used for A+ and B- signal of the EIA-485
-  * black for ground and red optionally used for DC, but not needed for CLAGE devices
+  * black for ground and red optionally used for DC, but not needed and not connected inside of CLAGE devices
 * CLAGE devices do not provide any internal termination
 * CLAGE devices do provide (from left to right):
   * VBUS (most common red; not connected optional to loop through)
