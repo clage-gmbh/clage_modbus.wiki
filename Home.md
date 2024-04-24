@@ -168,7 +168,7 @@ With this concept one can connect plenty devices distributed over a huge buildin
 No [star network](https://en.wikipedia.org/wiki/Star_network) or separated wire channels are needed.
 This leads to interference-free wired networking with optimum economy and higher reliability than any radio interface.
 
-> **Hint**: Behind the RTU/TCP modbus gateway the water heating devices can be controlled by [**Modbus TCP**](https://en.wikipedia.org/wiki/Modbus#Modbus_TCP_frame_format) only. There is no REST API as provided over WLAN and thus the smartphone APP will not work with that.
+> **Hint**: Behind the RTU/TCP modbus gateway the water heating devices can be controlled by [**Modbus TCP**](https://en.wikipedia.org/wiki/Modbus#Modbus_TCP_frame_format) only. There is no REST API as provided over WLAN and thus the smartphone APP will not work in LAN via Modbus Gateway.
 
 ## Usage
 
