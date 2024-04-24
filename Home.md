@@ -124,6 +124,7 @@ Example of five devices connected to a gateway connecting all devices to a LAN.
 * Like any other EIA-485 the two data lines shall be connected by **one pair** of a [**Twisted-Pair**-Kabel](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel).
 * If using same type of cable for Modbus and any others (e.g. KNX, BACnet, DMX512, ...) do use different colors, to clearly distinguish between different applications (e.g. green for KNX and violet for Modbus).
 * Do not mix different application on different pairs of the same cable.
+* Do **never branch** a bus cable.
 * Do not connect more than 32 devices on a single bus cable. If more devices are to be networked, form groups of fewer than 32 devices, each of which is connected to the LAN with a gateway (see grouping below).
 * Usual YCYM 2x2x0.8 cable for data communication has two twisted pairs
   * white and yellow used for A+ and B- signal of the EIA-485
