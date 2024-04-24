@@ -146,7 +146,7 @@ Example of five devices connected to a gateway connecting all devices to a LAN.
 Like any other RTU Modbus RTU device, CLAGE instant water heaters may be connected to a bus that is connected to a modbus RTU/TCP gateway.
 This allows the control of several devices on the RTU bus via a single gateway from within a LAN (see [[clage_modbus.py]] option `-i`  or `--ip_addr`).
 
-### Grouping
+### Grouping and Gateways
 
 If more then 31 devices are to be networked, do form groups of fewer than 32 devices.
 Each group can be connected by a gateway to the local network (LAN).
@@ -154,9 +154,9 @@ This allows the routing of the bus cables to be adapted to the structure of the 
 Since the devices are preconfigured at the factory with the last two digits as the bus ID, buses can easily be installed without prior configuration.
 You just have to make sure that no two devices with the same two final digits of the serial number are connected to one bus cable.
 The building control can later address any number of devices using
+
 * the **IP address** of the respective gateway and
-* the **modbus ID** of the instantaneous water heater
-connected behind the gateway.
+* the **modbus ID** of the instantaneous water heater connected behind the gateway.
 
 Combining modbus RTU bus topology with gateways to LAN allows the advantages of both concepts to be used:
 
