@@ -232,17 +232,17 @@ Using a modbus RTU to **modbus TCP gateway** connected to `192.168.5.160`:
 `clage_modbus.py -s 97 -r temp_setpoint_C10 -i 192.168.5.160`
 * `-i 192.168.5.160` Using modbus TCP on gateway on IP address 192.168.5.160 (default port 502)
 
-Using mbpoll to **set** the temperature **setpoint** to 34,5 °C:
+Using mbpoll to **set** the temperature **setpoint** to 34,5 °C and the maximum flow to 9,5 l/min:
 
-`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 /dev/ttyUSB_mod 345`
+`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 /dev/ttyUSB_mod 345 95`
 
 Same using **`clage_modbus.py`**:
 
-`clage_modbus.py -s 97 -w temp_setpoint_C10=34.5 -u COM1`
+`clage_modbus.py -s 97 -w temp_setpoint_C10=34.5 -w flow_max_lmin10=9.5 -u COM1`
 
 Same using **`clage_modbus.py`** via **Gateway**:
 
-`clage_modbus.py -s 97 -w temp_setpoint_C10=34.5 -i 192.168.5.160`
+`clage_modbus.py -s 97 -w temp_setpoint_C10=34.5 -w flow_max_lmin10=9.5 -i 192.168.5.160`
 
 Read **intake** and **outtake** temperature measurement:
 
