@@ -342,22 +342,22 @@ verändern.
 :   `./clage_modbus.py -s97 -r temp_setpoint_C10 -w temp_setpoint_C10=35.5`
 
 Zur vereinfachten Steuerung des Geräts in der im Gerät vorgegebenen Schrittweite,
-kann man auch die Gewünschte Anzahl Veränderungen angeben. Die einmalige Betätigung
+kann man auch die Gewünschte Anzahl Veränderungen angeben. Die *einmalige* Betätigung
 der Taste '+' entspricht damit
 
-:   ./clage_modbus.py -s97 -w temp_setpoint_delta_steps:1
+:   `./clage_modbus.py -s97 -w temp_setpoint_delta_steps:1`
 
-entsprechen wäre die dreimalige Betätigung der Taste '-'
+entsprechen wäre die *dreimalige* Betätigung der Taste '-'
 
-:   ./clage_modbus.py -s97 -w temp_setpoint_delta_steps:-3
+:   `./clage_modbus.py -s97 -w temp_setpoint_delta_steps:-3`
 
 Genauso kann man auch die Begrenzung des Durchfluss z.B. 2 Stufen erhöhen.
 
-:    ./clage_modbus.py -s97 -w flow_max_delta_steps:2
+:    `./clage_modbus.py -s97 -w flow_max_delta_steps:2`
 
-**Vorsicht**: Die Stufen entsprechen bei Temperaturen zwischen 35°C und 43°C einer Schrittweite von 0.5 K. Ebenso wird die Begrenzung des Durchfluss von 4.5 l/min bis 10 l/min in Schritten von 0.5 l/min durchgeführt. Oberhalb von 14 l/min `Automatik` und `Max`.
+*Vorsicht*: Die Stufen entsprechen bei Temperaturen zwischen 35°C und 43°C einer Schrittweite von 0.5 K. Ebenso wird die Begrenzung des Durchfluss von 4.5 l/min bis 10 l/min in Schritten von 0.5 l/min durchgeführt. Oberhalb von 14 l/min `Automatik` und `Max`.
 
-Die Register für Veränderung in Stufen (`_delta_steps`) sind für die einfachere Integration externen Bedienelemente über den Modbus vorgesehen.
+Die Register für Veränderung in Stufen (`*_delta_steps`) sind für die einfachere Integration externen Bedienelemente über den Modbus vorgesehen.
 
 ### Sequenzen
 
