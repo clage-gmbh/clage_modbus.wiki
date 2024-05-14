@@ -191,9 +191,19 @@ Control parameters are therefore mapped to modbus registers:
 * [CSV table](../blob/main/src/clage_modbus_tab.csv) and a
 * [Python map](../blob/main/src/clage_modbus_mapping.py)
 
+To recognize a CLAGE device and its register mapping version, there are three hard coded analog inputs:
+
+* AIN 400: `modbus_clage_magic_number` shall return 0xC1A6
+* AIN 401: `modbus_version_major` returns the major modbus mapping version (1 as of mai 2024)
+* AIN 402: `modbus_version_minor` returns the minor modbus mapping version (2 as of mai 2024 for FW v0.5.4)
+
+With mapping v1.2 there has been added a `modbus_word_order_big_endian` DOUT that is `false` on default for backward compatibility.
+To get a big endian word order for 32 bit and 64 bit values, this flag can be set to `true`.
+Otherwise it can be read to check if words need to be swapped to fit local system requirements.
+
 Any device capable of making modbus client requests can be configured to read and write water heater parameters.
 
-This can be done by a PC with
+This can also be done by a PC with
 
 1. a EIA-485 UART interface or
 2. over LAN using a RTU/TCP gateway
@@ -201,7 +211,7 @@ This can be done by a PC with
 For test an demonstration CLAGE is providing a python script,  see [[clage_modbus.py]]
 
 ### Examples
-Assuming a CLAGE instant water heater with S/N xxxxxx-xxxx**`97`** connected to a EIA-485 serial adapter to a PC.
+Assuming a CLAGE instant water heater with S/N xxxxxx-xxxx **`97`** connected to a EIA-485 serial adapter to a PC.
 Assuming the serial adapter to be **`COM1`** the current temperature setting e.g. can be read using the common modbus RTU tool **`mbpoll`** by:
 
 `mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 COM1`
