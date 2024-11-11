@@ -49,7 +49,7 @@ Auf [POSIX](https://de.wikipedia.org/wiki/Portable_Operating_System_Interface) k
 
 Sollten Meldungen über fehlende Module erscheinen, müssen diese nachinstalliert werden (siehe [Installing Python Modules](https://docs.python.org/3/installing/index.html) und [\#Python\_Module](#Python_Module)) z.B. durch.
 
-`pip3 install -r [**requirements.txt**](https://github.com/clage-gmbh/clage_modbus/tree/main/src/requirements.txt)`
+`pip3 install --upgrade -r [**requirements.txt**](https://github.com/clage-gmbh/clage_modbus/tree/main/src/requirements.txt)`
 
 Eine vollständige Installation sieht auf POSIX Systemen folgendermaßen aus:
 
@@ -59,7 +59,7 @@ cd clage_modbus/src
 # Make python and shell executable
 chmod 755 *.py *.sh
 # Install requirements
-pip3 install -r requirements.txt
+pip3 install --upgrade -r requirements.txt
 ```
 
 Danach ggf. noch die `PATH` Variable passend justieren.
