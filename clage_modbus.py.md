@@ -422,6 +422,64 @@ Diese Schreibweise ist zwar kompakter, wirkt aber in dieser Form auch schon eher
 
 Für komplexere Abläufe, kann man die in `clage_modbus.py` definierte Klasse `clage_modbus` auch in eigenen Python Skripten einbinden.
 
+### Initiale Einstellung der Maximalleistung
+Bei der erstmaligen Inbetriebnahme oder nach einem Rücksetzten auf Werkseinstellung (Jumper am Leistungsteil) muss die maximale Leistung für den weiteren Betrieb eingestellt werden.
+Im Folgenden finden Sie ein Beispiel mit einem RS485 Adapter an `ttyUSB0` und einem Durchlauferhitzer mit der Modbus Server ID `97`.
+
+Kommunikationsparameter festlegen und maximale Leistung abfragen:
+```text
+$ export CLAGE_MODBUS_UART=/dev/ttyUSB0
+$ export CLAGE_MODBUS_BAUDRATE=19200
+$ export CLAGE_MODBUS_PARITY=N
+$ export CLAGE_MODBUS_SERVER_ID=97
+$ ./clage_modbus.py -r power_max_kW10
+read of power_max_kW10[0] failed: Exception Response(132, 4, IllegalAddress)
+finish
+```
+Die Anfrage resultiert in einer Fehlermeldung `IllegalAddress` weil ohne eine Einstellung der maximalen Leistung dieser Wert nicht gelesen werden kann.
+
+Abfrage der MPS Stufe:
+```text
+$ ./clage_modbus.py -r mps_id
+1 = 1 u8mpsid : MPS level to be initially selected (0 to mps_id_end-1)
+finis
+```
+Die Vorgabe der Stufe ist 1 (default).
+
+Abfrage der Anzahl unterstützter MPS Stufen:
+```text
+$ ./clage_modbus.py -r mps_id_end
+4 = 4 u8mpsid : Number of MPS levels supported
+finish
+```
+Dieses Gerät unterstützt 4 verschiedene MPS Stufen die als [0...3] eingestellt werden können.
+
+Abfrage der elektrischen Maximalleistung jeder Stufe:
+```text
+$ ./clage_modbus.py -r mps0_kW10 mps1_kW10 mps2_kW10 mps3_kW10
+180 = 18.0 kW : Maximum power at MPS level 0
+210 = 21.0 kW : Maximum power at MPS level 1
+240 = 24.0 kW : Maximum power at MPS level 2
+270 = 27.0 kW : Maximum power at MPS level 3
+finish
+```
+Dieses Gerät unterstützt Maximalleistungen von 18 kW (0) bis 27 kW (3).
+
+Wir geben eine maximale Leistung von 24 kW (2) vor:
+```text
+$ ./clage_modbus.py -w mps_id:2
+finish
+```
+Das Gerät übernimmt die ausgewählte Stufe 24 kW (2) als zu verwendende Maximalleistung.
+
+Jetzt sollte die Abfrage von oben statt mit einem Fehler mit dem nun bekannten Wert beantwortet werden:
+```text
+$ ./clage_modbus.py -r power_max_kW10
+240 = 24.0 kW : Maximum power consumption [1/10 kW] (MPS selected)
+finish
+```
+Das Bestätigt die korrekte Übernahme der gewünschten Maximalleistung.
+
 ### Python Sequenzen
 
 Da es wenig Sinn macht in einer [Skriptsprache](wpde:Skriptsprache "wikilink") wie [Python](wpde:Python_(Programmiersprache) "wikilink") wieder ein Skriptsprache zu [implementieren](wpde:Implementierung#Softwaretechnik "wikilink"), sind keine komplexeren Vorgänge als konstante zyklische Sequenzen direkt auf der Kommandozeile vorgesehen.
