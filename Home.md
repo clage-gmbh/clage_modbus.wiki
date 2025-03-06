@@ -264,6 +264,34 @@ Same using **`mbpoll`**:
 * `-t3` Request read only 16 bit input register
 * `-c2` Request two consecutive registers (intake and outtake)
 
+## Auto Detection
+If you are planing to create an advanced modbus system with a plug and play like behavior, there is a need to automatically detect devices connected to a bus.
+For a single modbus there are possible server IDs ranging from 1 to 247.
+The ID zero is used for broadcasts but can not get replies.
+
+To be able to scan a bus for a CLAGE device, there is a hard coded constant provided as analog input 400.
+The value shall be hex `C1A6` (first 4 characters of CLAGE, decimal `49574`).
+By requesting this register for all 246 possible server IDs a bus can easily be scanned for any CLAGE device.
+If looking for CLAGE devices in their factory default setting, the scanned range can be reduced.
+In factory setting, each device is using the last two digits of the serial number as its bus ID.
+Devices with a serial number ending with "00" are using the bus ID 100 to prevent using the broadcast ID.
+So scanning for new CLAGE devices installed just needs to be done from ID 1 to 100.
+
+In the same way AIN 401 is providing the modbus mapping mayor version und AIN 402 the minor version.
+An increased minor version is indicating changes that are still backward compatible, like additional parameters mapped.
+An increased mayor version is indicating changes that are not necessarily backward compatible.
+This enables a check for compatibility.
+
+Looking a the parameter AIN 311 one can read the number of power levels the device is providing to be selected after installation (MPS).
+Parameter AIN 310 is providing the level index selected by the electrician who setup the device.
+This level index [0 ... (AIN 311 -1)] is referencing one of the possible maximum power rates that can be selected.
+These power levels can be read in AIN 312 to 315.
+Applying the level index to the array of power levels is providing the maximum power this device may consume from the supply network.
+
+By adjusting the temperature and maximum flow of water the effective load can be limited.
+The effective load is linear to the temperature difference between inlet and outlet and is linear to the water flow rate.
+If there is a need to reduce the effective electrical load of an instant water heater, one can decide to reduce the flow, the temperature difference or both.
+
 ## License
 
 Copyright 2023 CLAGE GmbH, Germany
