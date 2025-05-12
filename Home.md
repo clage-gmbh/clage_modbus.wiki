@@ -244,7 +244,7 @@ Using a modbus RTU to **modbus TCP gateway** connected to `192.168.5.160`:
 
 Using mbpoll to **set** the temperature **setpoint** to 34,5 °C and the maximum flow to 9,5 l/min:
 
-`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 /dev/ttyUSB_mod 345 95`
+`mbpoll -m rtu -b19200 -d8 -s1 -P none -F -a97 -r1 -t4 /dev/ttyUSB0 345 95`
 
 Same using **`clage_modbus.py`**:
 
