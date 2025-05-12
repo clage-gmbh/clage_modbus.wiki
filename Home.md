@@ -265,6 +265,7 @@ Same using **`mbpoll`**:
 * `-c2` Request two consecutive registers (intake and outtake)
 
 ## Auto Detection
+
 If you are planing to create an advanced modbus system with a plug and play like behavior, there is a need to automatically detect devices connected to a bus.
 For a single modbus there are possible server IDs ranging from 1 to 247.
 The ID zero is used for broadcasts but can not get replies.
@@ -288,13 +289,15 @@ This level index [0 ... (AIN 311 -1)] is referencing one of the possible maximum
 These power levels can be read in AIN 312 to 315.
 Applying the level index to the array of power levels is providing the maximum power this device may consume from the supply network.
 
+## Load Management
+
 By adjusting the temperature and maximum flow of water the effective load can be limited.
-The effective load is linear to the temperature difference between inlet and outlet and is linear to the water flow rate.
+The effective load is linear to the **temperature difference between inlet and outlet** and is linear to the **water flow rate**.
 If there is a need to reduce the effective electrical load of an instant water heater, one can decide to reduce the flow, the temperature difference or both.
 
 ## License
 
-Copyright 2023 CLAGE GmbH, Germany
+Copyright 2023, 2024, 2025 CLAGE GmbH, Germany
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
