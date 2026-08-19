@@ -1,9 +1,9 @@
 <p align="center"><img src="https://www.clage.com/assets/gfx/logo.svg" alt="CLAGE GmbH" width="150"> <i>Modbus</i></p>
 
-*Für Test und als Referenzimplementierung für die Nutzung der Modbus RTU API eines CLAGE Durchlauferhitzers, wurde ein Werkzeug für die Kommandozeile in Python geschrieben* 
+*Für Test und als Referenzimplementierung für die Nutzung der Modbus RTU API eines CLAGE Durchlauferhitzers, wurde ein Werkzeug für die Kommandozeile in Python geschrieben*
 <!-- div class="notranslate" translate="no">(automatically translated versions <a href="https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=wapp"  class="notranslate" translate="no"><b>EN</b></a> )</div -->
 
-Automatically translated versions <span class="notranslate" translate="no">[**EN**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=wapp), [**FR**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr-FR&_x_tr_pto=wapp), [**NL**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=nl&_x_tr_hl=nl-NL&_x_tr_pto=wapp), [**PL**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=pl&_x_tr_hl=pl-PL&_x_tr_pto=wapp), [**PT**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=pt&_x_tr_hl=pt-PT&_x_tr_pto=wapp), [**ES**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es-ES&_x_tr_pto=wapp), [**RU**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=ru&_x_tr_hl=ru-RU&_x_tr_pto=wapp), [**CS**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=cs&_x_tr_hl=cs-CS&_x_tr_pto=wapp), [**SK**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=sk&_x_tr_hl=sk-SK&_x_tr_pto=wapp), [**BG**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=bg&_x_tr_hl=bg-BG&_x_tr_pto=wapp), [**SR**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=sr&_x_tr_hl=sr-SR&_x_tr_pto=wapp)</span> *Do not click twice. There is not translation of the translation.*
+Automatically translated versions <span class="notranslate" translate="no">[**EN**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=wapp), [**FR**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=fr&_x_tr_hl=fr-FR&_x_tr_pto=wapp), [**NL**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=nl&_x_tr_hl=nl-NL&_x_tr_pto=wapp), [**PL**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=pl&_x_tr_hl=pl-PL&_x_tr_pto=wapp), [**PT**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=pt&_x_tr_hl=pt-PT&_x_tr_pto=wapp), [**ES**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=es-ES&_x_tr_pto=wapp), [**RU**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=ru&_x_tr_hl=ru-RU&_x_tr_pto=wapp), [**CS**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=cs&_x_tr_hl=cs-CS&_x_tr_pto=wapp), [**SK**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=sk&_x_tr_hl=sk-SK&_x_tr_pto=wapp), [**BG**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=bg&_x_tr_hl=bg-BG&_x_tr_pto=wapp), [**SR**](https://github-com.translate.goog/clage-gmbh/clage_modbus/wiki/clage_modbus.py?_x_tr_sl=auto&_x_tr_tl=sr&_x_tr_hl=sr-SR&_x_tr_pto=wapp)</span> *Do not click twice. There is no translation of the translation.*
 
 ***
 
@@ -18,8 +18,8 @@ Automatically translated versions <span class="notranslate" translate="no">[**EN
 
 ## Voraussetzungen
 
-Das Skript läuft unter Python Version 3 und benötigt ein Reihe von Modulen, die größtenteils zur Standardinstallation gehören sollten.
-Sollte das im Einzelfall nicht der Fall sein, können diese Module entweder über der Softwareverwaltung des Betriebssystems oder mit
+Das Skript läuft unter Python Version 3 und benötigt eine Reihe von Modulen, die größtenteils zur Standardinstallation gehören sollten.
+Sollte das im Einzelfall nicht der Fall sein, können diese Module entweder über die Softwareverwaltung des Betriebssystems oder mit
 [`pip3`](https://www.activestate.com/resources/quick-reads/how-to-install-and-use-pip3/)
 nachinstalliert werden. Benötigt werden u.a.:
 
@@ -43,18 +43,18 @@ Falls das Betriebssystem nicht automatisch erkennt, dass die Datei ein ausführb
 
 `python3 ./clage_modbus.py -h` bzw. `python clage_modbus.py -h`
 
-Auf [POSIX](https://de.wikipedia.org/wiki/Portable_Operating_System_Interface) konformen Systemen genügt es in der Regel wenn Python v3 installiert ist und das Skript als Ausführbar markiert wurde.
+Auf [POSIX](https://de.wikipedia.org/wiki/Portable_Operating_System_Interface) konformen Systemen genügt es in der Regel, wenn Python v3 installiert ist und das Skript als ausführbar markiert wurde.
 
 `chmod 755 clage_modbus.py`.
 
-Sollten Meldungen über fehlende Module erscheinen, müssen diese nachinstalliert werden (siehe [Installing Python Modules](https://docs.python.org/3/installing/index.html) und [\#Python\_Module](#Python_Module)) z.B. durch.
+Sollten Meldungen über fehlende Module erscheinen, müssen diese nachinstalliert werden (siehe [Installing Python Modules](https://docs.python.org/3/installing/index.html) und [Python Module](#python-module)) z.B. durch:
 
-`pip3 install --upgrade -r [**requirements.txt**](https://github.com/clage-gmbh/clage_modbus/tree/main/src/requirements.txt)`
+`pip3 install --upgrade -r requirements.txt`
 
 Eine vollständige Installation sieht auf POSIX Systemen folgendermaßen aus:
 
-``` {.bash}
-git clone https://github.com/clage-gmbh/clage_modbus.git 
+```bash
+git clone https://github.com/clage-gmbh/clage_modbus.git
 cd clage_modbus/src
 # Make python and shell executable
 chmod 755 *.py *.sh
@@ -77,7 +77,7 @@ Beim Anschluss ist darauf zu achten, dass der EIA-485 Bus
 2. die Leitung nirgends Abzweigungen enthält, sondern der Bus eine lineare [Topologie](https://de.wikipedia.org/wiki/Topologie_(Rechnernetz)) aufweist
 3. ein Kabel mit dem passenden [Wellenwiderstand](https://de.wikipedia.org/wiki/Wellenwiderstand) verwendet wurde
 4. ein [Kabel mit verdrillten Doppeladern](https://de.wikipedia.org/wiki/Twisted-Pair-Kabel) verwendet wurde
-5. alle Geräte die mit dem Bus kommunizieren sollen mit diesem verbunden und geeignet Versorgt sind
+5. alle Geräte, die mit dem Bus kommunizieren sollen, mit diesem verbunden und geeignet versorgt sind
 6. an allen Geräten die Leitungen **A+** und **B-** mit der korrekten [Polarität](https://de.wikipedia.org/wiki/Polarität_(Physik)) angeschlossen wurden.
 
 #### Sonderfall METZ Connect
@@ -109,7 +109,7 @@ Das Gleiche gilt, wenn man von der Voreinstellung abweichende Übertragungsparam
 
 ### Modbus TCP
 
-Wenn der CLAGE Durchlauferhitzer mit einem Modbus verbunden ist an dem ein **Gateway** arbeitet, kann man ihn auch über Modbus TCP abfrage und steuern.
+Wenn der CLAGE Durchlauferhitzer mit einem Modbus verbunden ist, an dem ein **Gateway** arbeitet, kann man ihn auch über Modbus TCP abfragen und steuern.
 Dazu benötigt das Skript die IP-Adresse des Gateways und ggf. die eingestellte Nummer des Ports.
 
 `./clage_modbus.py --ip_addr 192.168.5.160 --port 502 --server_id=97 --read temp_setpoint_C10`
@@ -125,23 +125,23 @@ Betriebssysteme erlauben es Voreinstellungen auch über [Umgebungsvariablen](htt
 `clage_modbus.py` unterstützt die folgenden Variablen:
 
 * `CLAGE_MODBUS_SERVER_ID` Modbus Server ID des Durchlauferhitzers
-* `CLAGE_MODBUS_IP_ADDR` TCP/IP Adresse des Gateways das mit dem Durchlauferhitzer über Modbus verbunden ist
-* `CLAGE_MODBUS_IP_PORT` TCP Port des Gateways
-* `CLAGE_MODBUS_UART` Name der seriellen Schnittstelle die für Modbus RTU genutzt werden soll
-* `CLAGE_MODBUS_BAUDRATE` Baudrate die für die Übertragung auf der seriellen Schnittstelle genutzt werden soll
-* `CLAGE_MODBUS_PARITY` [Paritätsbit](wpde:Paritätsbit "wikilink") für die Übertragung auf der seriellen Schnittstelle
+* `CLAGE_MODBUS_IP_ADDR` TCP/IP-Adresse des Gateways, das mit dem Durchlauferhitzer über Modbus verbunden ist
+* `CLAGE_MODBUS_IP_PORT` TCP-Port des Gateways
+* `CLAGE_MODBUS_UART` Name der seriellen Schnittstelle, die für Modbus RTU genutzt werden soll
+* `CLAGE_MODBUS_BAUDRATE` Baudrate, die für die Übertragung auf der seriellen Schnittstelle genutzt werden soll
+* `CLAGE_MODBUS_PARITY` [Paritätsbit](https://de.wikipedia.org/wiki/Parit%C3%A4tsbit) für die Übertragung auf der seriellen Schnittstelle
 
 Es gelten dabei folgende Prioritäten, wobei jede Stufe die Einstellungen
 der vorherigen überschreibt:
 
-* Manche Parameter haben ein feste Voreinstellung
+* Manche Parameter haben eine feste Voreinstellung
 * Manche Parameter können ggf. ermittelt werden (z.B. Suche nach letzter serieller Schnittstelle)
-* Parameter die als Umgebungsvariable definiert sind
-* Parameter die auf der Kommandozeile vorgegeben werden
+* Parameter, die als Umgebungsvariable definiert sind
+* Parameter, die auf der Kommandozeile vorgegeben werden
 
 Die Kommandozeile überschreibt also zum Schluss bei Bedarf alle anderen.
 Ist auf diesem Weg eine IP-Adresse gesetzt, wird Modbus TCP verwendet.
-Nur wenn auf keinem Weg eine IP-Adresse gesetzt wurde, aber eine serielle Schnittstelle bekannt ist wird Modbus RTU verwendet.
+Nur wenn auf keinem Weg eine IP-Adresse gesetzt wurde, aber eine serielle Schnittstelle bekannt ist, wird Modbus RTU verwendet.
 
 Wenn das Resultat nicht der Erwartung entspricht, sollte man sich die Ausgabe der Option `--verbose` kurz `-v` ansehen.
 Auf POSIX konformen System kann man das Skript also z.B. fest auf die Verwendung eines vorgegebenen Gateways und einer Server ID einstellen, indem man die dafür vorgesehenen Umgebungsvariablen exportiert.
@@ -159,13 +159,13 @@ Das Skript gibt eine Reihe typischer Beispielanwendungen aus, wenn es mit der Op
 
 `./clage_modbus.py --server_id=0 --examples`
 
-Die Angabe der Modbus Server ID is obligatorisch, da sonst nicht geklärt ist, welches Gerät am Bus gemeint ist.
+Die Angabe der Modbus Server ID ist obligatorisch, da sonst nicht geklärt ist, welches Gerät am Bus gemeint ist.
 Hier geben wir einfach die Adresse für [Broadcast](https://de.wikipedia.org/wiki/Broadcast) (0) an.
 
 Die Durchlauferhitzer der CLAGE GmbH verwenden ab Werk die letzten zwei Ziffern ihrer Seriennummer als Modbus Server ID.
 Sollten die Ziffern beide Null sein (`S/N xxxxx00`) wird 100 verwendet, da das Gerät ansonsten auf der Adresse für [Broadcast](https://de.wikipedia.org/wiki/Broadcast) arbeiten würde.
 
-Die meisten Optionen haben eine lange, gut lesbare und ein kurze Schreibweise.
+Die meisten Optionen haben eine lange, gut lesbare und eine kurze Schreibweise.
 
 `./clage_modbus.py -s0 -x`
 
@@ -187,7 +187,7 @@ Der wichtigste Parameter eines Durchlauferhitzers ist die Temperatur, die er am 
 Dieser Parameter hat den Namen `temp_setpoint_C10`.
 
 * `temp` weist auf eine Temperatur hin
-* `setpoint` weist auf einen Vorgabe (Sollwert) hin
+* `setpoint` weist auf eine Vorgabe (Sollwert) hin
 * `C10` gibt an, dass der Wert in 10tel Grad Celsius übertragen wird.
 
 Man kann die aktuelle Einstellung mit der Option `--read` lesen.
@@ -234,10 +234,10 @@ Man kann z.B. alle Parameter eines Geräts in eine CSV-Datei speichern.
 Will man eine Ausgabe später in einen zeitlichen Zusammenhang mit einer anderen Ausgabe stellen, ist es hilfreich wenn beide Tabellen eine einheitliche chronologisch sortierbare Zeitmarke haben.
 Die Option `--timestamp` kurz `-t` erlaubt dazu drei Einstellungen:
 
-* `no`: Der Ausgabe wird keine Zeitmarke vorangestellt. Das die Voreinstellung.
+* `no`: Der Ausgabe wird keine Zeitmarke vorangestellt. Das ist die Voreinstellung.
 
 * `iso`: Der Ausgabe wird eine UTC Zeitmarke nach [ISO 8601](https://de.wikipedia.org/wiki/ISO_8601) vorangestellt.
-Dieses Format ist so aufgebaut, dass eine [lexikalische Sortierung](https://de.wikipedia.org/wiki/Lexikographische_Ordnung) gleichzeitig auch einer [chronologieschen](https://de.wikipedia.org/wiki/Chronologie) Ordnung entspricht.
+Dieses Format ist so aufgebaut, dass eine [lexikalische Sortierung](https://de.wikipedia.org/wiki/Lexikographische_Ordnung) gleichzeitig auch einer [chronologischen](https://de.wikipedia.org/wiki/Chronologie) Ordnung entspricht.
 Damit können mehrere Dateien mit entsprechenden Ausgaben durch einfaches aneinanderfügen und anschließendes Sortieren in eine gemeinsame Zeitreihe überführt werden.
 
   `cat einzeltabelle*.csv | sort >gemeinsam.csv`
@@ -248,7 +248,7 @@ Die Darstellung ist kompakter aber nicht mehr für Menschen lesbar.
 
   `cat einzeltabelle*.csv | sort -n -t ',' -k 1 >gemeinsam.csv`
 
-Will man z.B. für die Prüfung der [EMV Störfestigkeit](https://de.wikipedia.org/wiki/Störfestigkeit_(EMV)) eine Regelmäßige Temperaturverstellung für die spätere Auswertung protokollieren, kann man eine Sequenz (siehe [\#Sequenzen](#Sequenzen "wikilink")) mit Zeitmarken in eine Datei schreiben.
+Will man z.B. für die Prüfung der [EMV Störfestigkeit](https://de.wikipedia.org/wiki/Störfestigkeit_(EMV)) eine regelmäßige Temperaturverstellung für die spätere Auswertung protokollieren, kann man eine Sequenz (siehe [Sequenzen](#sequenzen)) mit Zeitmarken in eine Datei schreiben.
 
 `./clage_modbus.py -s97 -a t=temp_setpoint_C10 -cR t=45 t w:1s t=32 t w:1s -f r -t iso >protokoll.csv`
 
@@ -261,12 +261,12 @@ Das entspricht in ausführlicher Schreibweise
 Treten bei der Abfrage von Parametern Fehler auf, kann man verschiedene Möglichkeiten zur Diagnose nutzen.
 Die Option `--verbose` kurz `-v` zeigt zusätzliche Ausgaben an.
 Will man ein Gerät testen, kann man als einzigen zu lesenden Parameter `list` oder kurz `l` angeben.
-Damit werden alle mit `--list` angezeigten und in den Lookup-Tabelle bekannten Parameter abgefragt.
+Damit werden alle mit `--list` angezeigten und in den Lookup-Tabellen bekannten Parameter abgefragt.
 
 `./clage_modbus.py -s97 --read list --verbose`
 
-Es ist allerdings normal, dass einige Parameter nicht gelesen werden können und entsprechende Meldung erfolgt.
-Es existieren Parameter die ihrem Konzept nach nur zum Schreiben vorgesehen sind, oder nur nachdem sie geschrieben wurden wieder ausgelesen werden können.
+Es ist allerdings normal, dass einige Parameter nicht gelesen werden können und eine entsprechende Meldung erfolgt.
+Es existieren Parameter, die ihrem Konzept nach nur zum Schreiben vorgesehen sind oder nur nachdem sie geschrieben wurden wieder ausgelesen werden können.
 Beispiel:
 
 `read modbus_epoch_s[0]: Exception Response(131, 3, IllegalAddress)`
@@ -310,22 +310,22 @@ Dabei sind jedem Parameter Attribute zugeordnet:
 
 * Datentyp: `u16`, `i32`, \...
 * Einheit: `10lmin`, `10C`, \...
-* Modbus Art des Registers: `ain`, `din`, `aout`, `dout` (lesbar,
+* Modbus-Art des Registers: `ain`, `din`, `aout`, `dout` (lesbar,
     schreib und lesbar, Schalter (boolean), Stellgröße (analog))
-* Modbus Adresse des Registers
+* Modbus-Adresse des Registers
 
 Anhand dieser Angaben ermittelt das Skript wie der betreffende
-Parameters übertragen wird, umzurechnen ist und ob er auf mehrere
+Parameter übertragen wird, umzurechnen ist und ob er auf mehrere
 Register verteilt ist.
 
-Man kann von einem Parameter seinen rohen Registerwert mit \':\'
+Man kann von einem Parameter seinen rohen Registerwert mit `:`
 schreiben
 
 :   `./clage_modbus.py -s97 -w temp_setpoint_C10:355`
 
 das entspricht dann einer Temperaturvorgabe von 35.5 °C. Bei Parametern
 mit unterstützter Umrechnung kann auch der Wert in seiner lesbareren
-Form mit \'=\' eingegeben werden
+Form mit `=` eingegeben werden
 
 :   `./clage_modbus.py -s97 -w temp_setpoint_C10=35.5`
 
@@ -342,45 +342,45 @@ verändern.
 :   `./clage_modbus.py -s97 -r temp_setpoint_C10 -w temp_setpoint_C10=35.5`
 
 Zur vereinfachten Steuerung des Geräts in der im Gerät vorgegebenen Schrittweite,
-kann man auch die Gewünschte Anzahl Veränderungen angeben. Die *einmalige* Betätigung
+kann man auch die gewünschte Anzahl Veränderungen angeben. Die *einmalige* Betätigung
 der Taste '+' entspricht damit
 
 :   `./clage_modbus.py -s97 -w temp_setpoint_delta_steps:1`
 
-entsprechen wäre die *dreimalige* Betätigung der Taste '-'
+entsprechend wäre die *dreimalige* Betätigung der Taste '-'
 
 :   `./clage_modbus.py -s97 -w temp_setpoint_delta_steps:-3`
 
-Genauso kann man auch die Begrenzung des Durchfluss z.B. 2 Stufen erhöhen.
+Genauso kann man auch die Begrenzung des Durchflusses z.B. um 2 Stufen erhöhen.
 
 :    `./clage_modbus.py -s97 -w flow_max_delta_steps:2`
 
-*Vorsicht*: Die Stufen entsprechen bei Temperaturen zwischen 35°C und 43°C einer Schrittweite von 0.5 K. Ebenso wird die Begrenzung des Durchfluss von 4.5 l/min bis 10 l/min in Schritten von 0.5 l/min durchgeführt. Oberhalb von 14 l/min `Automatik` und `Max`.
+*Vorsicht*: Die Stufen entsprechen bei Temperaturen zwischen 35°C und 43°C einer Schrittweite von 0.5 K. Ebenso wird die Begrenzung des Durchflusses von 4.5 l/min bis 10 l/min in Schritten von 0.5 l/min durchgeführt. Oberhalb von 14 l/min `Automatik` und `Max`.
 
-Die Register für Veränderung in Stufen (`*_delta_steps`) sind für die einfachere Integration externen Bedienelemente über den Modbus vorgesehen.
+Die Register für Veränderung in Stufen (`*_delta_steps`) sind für die einfachere Integration externer Bedienelemente über den Modbus vorgesehen.
 
 ### Sequenzen
 
-Für einfache Prüfläufe, können Schreib- und Lesezugriffe auch in einer
+Für einfache Prüfläufe können Schreib- und Lesezugriffe auch in einer
 Reihenfolge als Sequenz ausgeführt werden. Das Lesen und anschließende
-Veränder der Temperaturvorgabe ist damit auch so möglich.
+Verändern der Temperaturvorgabe ist damit auch so möglich.
 
 :   `./clage_modbus.py -s97 -R temp_setpoint_C10 temp_setpoint_C10=45.5`
 
-Die Option `-R` oder lang `--run` liest eine Folge von Aktionen die aus
+Die Option `-R` oder lang `--run` liest eine Folge von Aktionen, die aus
 
-* Lesezugriffen bestehen wenn nur der Parametername gegeben ist (z.B. `temp_setpoint_C10`)
+* Lesezugriffen bestehen, wenn nur der Parametername gegeben ist (z.B. `temp_setpoint_C10`)
 * Schreibzugriffe in ihrer
-  * rohen Form `<Parametername>`{=html}`:``<Ganzzahl>`{=html} (z.B. `temp_setpoint_C10:365`)
-  * oder als Ausdruck `<Parametername>`{=html}`=``<Ausdruck>`{=html} (z.B. `temp_setpoint_C10=36.5`)
-* Wartezeiten in Sekunden `wait:``<Zahl>`{=html}`<Einheit>`{=html} (z.B. `wait:1s`)
+  * rohen Form `<Parametername>:<Ganzzahl>` (z.B. `temp_setpoint_C10:365`)
+  * oder als Ausdruck `<Parametername>=<Ausdruck>` (z.B. `temp_setpoint_C10=36.5`)
+* Wartezeiten in Sekunden `wait:<Zahl><Einheit>` (z.B. `wait:1s`)
 
 Zusammen mit der Option `--cycle` oder kurz `-c` kann man damit den Stimulus für einfache Tests erzeugen.
-Will man z.B. auf dem Modbus regelmäßigen Datenverkehr den man am Display erkennen kann, so kann man zyklisch die Temperatur verändern.
+Will man z.B. auf dem Modbus regelmäßigen Datenverkehr, den man am Display erkennen kann, so kann man zyklisch die Temperatur verändern.
 
 `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 wait:1s temp_setpoint_C10=35 wait:1s`
 
-Will man jetzt jeweils noch den Wert zurück lesen um auch auf diesem Weg die Übertragung zu prüfen, kann man in die Sequenz Lesezugriffe einfügen.
+Will man jetzt jeweils noch den Wert zurücklesen, um auch auf diesem Weg die Übertragung zu prüfen, kann man in die Sequenz Lesezugriffe einfügen.
 
 `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:1s temp_setpoint_C10=35 temp_setpoint_C10 wait:1s`
 
@@ -404,7 +404,7 @@ Hinter `wait:` können Zeiten mit Einheiten verwendet werden:
 * `w` Wochen
 
 Zusätzlich kann die Zeit eine Gleitkommazahl sein.
-Einen schnelleren Ablauf bekommt als also mit
+Einen schnelleren Ablauf bekommt man also mit
 
 `./clage_modbus.py -s97 -cR temp_setpoint_C10=45.5 temp_setpoint_C10 wait:250ms temp_setpoint_C10=35 temp_setpoint_C10 wait:250ms`
 
@@ -420,11 +420,11 @@ Das Beispiel oben kann also auch so geschrieben werden.
 
 Diese Schreibweise ist zwar kompakter, wirkt aber in dieser Form auch schon eher kryptisch.
 
-Für komplexere Abläufe, kann man die in `clage_modbus.py` definierte Klasse `clage_modbus` auch in eigenen Python Skripten einbinden.
+Für komplexere Abläufe kann man die in `clage_modbus.py` definierte Klasse `clage_modbus` auch in eigenen Python-Skripten einbinden.
 
 ### Initiale Einstellung der Maximalleistung
-Bei der erstmaligen Inbetriebnahme oder nach einem Rücksetzten auf Werkseinstellung (Jumper am Leistungsteil) muss die maximale Leistung für den weiteren Betrieb eingestellt werden.
-Im Folgenden finden Sie ein Beispiel mit einem RS485 Adapter an `ttyUSB0` und einem Durchlauferhitzer mit der Modbus Server ID `97`.
+Bei der erstmaligen Inbetriebnahme oder nach einem Rücksetzen auf Werkseinstellung (Jumper am Leistungsteil) muss die maximale Leistung für den weiteren Betrieb eingestellt werden.
+Im Folgenden finden Sie ein Beispiel mit einem RS485 Adapter an `ttyUSB0` und einem Durchlauferhitzer mit der Modbus-Server-ID `97`.
 
 Kommunikationsparameter festlegen und maximale Leistung abfragen:
 ```text
@@ -442,7 +442,7 @@ Abfrage der MPS Stufe:
 ```text
 $ ./clage_modbus.py -r mps_id
 1 = 1 u8mpsid : MPS level to be initially selected (0 to mps_id_end-1)
-finis
+finish
 ```
 Die Vorgabe der Stufe ist 1 (default).
 
@@ -478,15 +478,15 @@ $ ./clage_modbus.py -r power_max_kW10
 240 = 24.0 kW : Maximum power consumption [1/10 kW] (MPS selected)
 finish
 ```
-Das Bestätigt die korrekte Übernahme der gewünschten Maximalleistung.
+Das bestätigt die korrekte Übernahme der gewünschten Maximalleistung.
 
 ### Python Sequenzen
 
-Da es wenig Sinn macht in einer [Skriptsprache](wpde:Skriptsprache "wikilink") wie [Python](wpde:Python_(Programmiersprache) "wikilink") wieder ein Skriptsprache zu [implementieren](wpde:Implementierung#Softwaretechnik "wikilink"), sind keine komplexeren Vorgänge als konstante zyklische Sequenzen direkt auf der Kommandozeile vorgesehen.
-Wer komplexere Vorgänge implementieren möchte, der kann sehr einfach die Klassen `clage_modbus` in einem eigenen Python Skript verwenden.
+Da es wenig Sinn macht, in einer [Skriptsprache](https://de.wikipedia.org/wiki/Skriptsprache) wie [Python](https://de.wikipedia.org/wiki/Python_(Programmiersprache)) wieder eine Skriptsprache zu [implementieren](https://de.wikipedia.org/wiki/Implementierung#Softwaretechnik), sind keine komplexeren Vorgänge als konstante zyklische Sequenzen direkt auf der Kommandozeile vorgesehen.
+Wer komplexere Vorgänge implementieren möchte, der kann sehr einfach die Klassen `clage_modbus` in einem eigenen Python-Skript verwenden.
 Das soll hier am Beispiel einer Temperaturrampe gezeigt werden.
 
-``` {.python}
+```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 #
@@ -513,16 +513,16 @@ while True:
 # EOF
 ```
 
-Dieses Beispiel übernimmt alle nicht zu verändernden Funktionen des oben beschriebenen Werkzeugs für die Kommandozeile, lädt die Datei aber nicht als auszuführendes Skript sondern als Modul.
+Dieses Beispiel übernimmt alle nicht zu verändernden Funktionen des oben beschriebenen Werkzeugs für die Kommandozeile, lädt die Datei aber nicht als auszuführendes Skript, sondern als Modul.
 Dadurch wird die Funktion `main()` des Werkzeugs nicht aufgerufen.
 Stattdessen kann man die Vorgänge im eigenen Skript selbst steuern, aber mit allem Komfort der darunter liegenden Klasse des ursprünglichen Werkzeugs.
 
 ### Shell Sequenzen
 
-Das Python Skript lässt sich natürlich auch aus jedem anderen Skript heraus verwenden.
+Das Python-Skript lässt sich natürlich auch aus jedem anderen Skript heraus verwenden.
 Das Beispiel der Temperaturrampe lässt sich z.B. auch als Shell-Skript erstellen.
 
-``` {.bash}
+```bash
 #!/bin/bash
 #
 # Temperature ramp by TCP-Modbus gateway
@@ -550,11 +550,11 @@ done
 
 ### Modbus GUI
 
-Wer eine richtige interaktive GUI mit einem Modbus Klienten erstellen möchte, der sollte das nicht mit einem synchronen Modbus Klienten wie `pymodbus.client.sync` machen, da die GUI ansonsten während der Abfragen blockiert.
+Wer eine richtige interaktive GUI mit einem Modbus-Klienten erstellen möchte, der sollte das nicht mit einem synchronen Modbus-Klienten wie `pymodbus.client.sync` machen, da die GUI ansonsten während der Abfragen blockiert.
 Dafür ist die Klasse `clage_modbus` eigentlich nicht entwickelt worden.
-Wer aber einfach nur ein paar simple Anzeigen und Aktionen mit einem graphischen Frontend versehen möchte, der kann das indem er `tk` zusammen mit `clage_modbus` verwendet.
+Wer aber einfach nur ein paar simple Anzeigen und Aktionen mit einem graphischen Frontend versehen möchte, der kann das, indem er `tk` zusammen mit `clage_modbus` verwendet.
 
-``` {.python}
+```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 #
@@ -611,15 +611,15 @@ Fügt in das Fenster einen Rahmen für ein Label ein.
 Fügt in den Rahmen ein Label mit einer zu zeigenden Variablen ein.
 Danach wird alles angezeigt und die Arbeitsschleife der GUI betrieben.
 Mit `after()` wird dafür gesorgt, dass ein Objekt der Klasse `clage_modbus` einmal pro Sekunde nach der aktuellen Temperatureinstellung gefragt wird.
-Aus diesem Wert, wird die String-Variable des Labels aktualisiert.
-Das Beispiel übernimmt ansonsten die Eigenschaften von `clage_modbus.py` und wird genauso mit Angabe der Server ID gestartet.
+Aus diesem Wert wird die String-Variable des Labels aktualisiert.
+Das Beispiel übernimmt ansonsten die Eigenschaften von `clage_modbus.py` und wird genauso mit Angabe der Server-ID gestartet.
 
 `./clage_modbus_gui.py -s97`
 
-Mit dieser Methode kann man sich relativ einfach ein eigenes Widget zur Anzeige eines zu [pollenden](wpde:Polling_(Informatik) "wikilink") Parameters erstellen.
+Mit dieser Methode kann man sich relativ einfach ein eigenes Widget zur Anzeige eines zu [pollenden](https://de.wikipedia.org/wiki/Polling_(Informatik)) Parameters erstellen.
 Erstellt man mehrere dieser Widgets für verschiedene Parameter in einem Grid-Layout, erhält man eine kontinuierliche Anzeige der Werte.
 
-``` {.python}
+```python
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 #
@@ -704,19 +704,19 @@ window.mainloop()
 
 ### Python Module
 
-Einige Module haben in den Archiven nicht exakt den Namen mit dem sie importiert werden.
+Einige Module haben in den Archiven nicht exakt den Namen, mit dem sie importiert werden.
 So kann z.B. das Modul `dateutil` auch unter `python-dateutil` vorliegen.
-Besonders in den Systemeigenen Paketverwaltungen wird oft auch die Skriptsprache und sogar deren Version vor den Namen gestellt, um sie von gleichnamigen Modulen anderen Sprachen oder Versionen zu unterscheiden.
-Will man z.B. `dateutil` für Python Version 3 unter Ubuntu 22.04.3 LTS nicht mit `pip3` sondern mit der Systemeigenen Paketverwaltung installieren, geht das so.
+Besonders in den systemeigenen Paketverwaltungen wird oft auch die Skriptsprache und sogar deren Version vor den Namen gestellt, um sie von gleichnamigen Modulen anderer Sprachen oder Versionen zu unterscheiden.
+Will man z.B. `dateutil` für Python Version 3 unter Ubuntu 22.04.3 LTS nicht mit `pip3` sondern mit der systemeigenen Paketverwaltung installieren, geht das so.
 
 `sudo apt-get install python3-dateutil`
 
 Ohne dieses Präfix wären weit verbreitete Funktionsbibliotheken wie z.B. `yaml` nicht identifizierbar, da es z.B. auch `node-js-yaml` als Paket gibt.
-Die Paketverwaltungen habe aber alle Funktionen, die einem dabei helfen den richtigen Namen für den benötigten Fall zu finden.
+Die Paketverwaltungen haben aber alle Funktionen, die einem dabei helfen, den richtigen Namen für den benötigten Fall zu finden.
 
 `apt-cache search dateutil`
 
-Einige Module haben aber aufgrund bereits belegter Namen auch innerhalb von Pip Installs Packages (PIP) vom importierten Namen abweichende
+Einige Module haben aber aufgrund bereits belegter Namen auch innerhalb von Python-Paketen vom importierten Namen abweichende
 Namen. In dem von `pip3` verwendeten Archiv [PyPI](https://pypi.org) (*Python Package Index*) gibt es dafür auch eine Suchfunktion z.B.
 [search dateutil](https://pypi.org/search/?q=dateutil).
 Hier kann man dann auch sehen, woher die verschiedenen Namen kommen.

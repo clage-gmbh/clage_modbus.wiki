@@ -69,8 +69,8 @@ In the same way analog inputs and outputs have common historic names:
 
 | signal type | signal direction | short    | bits | access types | function codes | historic names   | memory mapping address |
 | ----------- | ---------------- | -------- | ---- | ------------ | -------------- | ---------------- | ---------------------- |
-| discrete    | output           | **dout** |  1   | read / write | 01, 05, 15     | coil             | 00001                  |
-| discrete    | input            | **din**  |  1   | read only    | 02             | contact          | 10001                  |
+| discrete    | output           | **dout** | 1    | read / write | 01, 05, 15     | coil             | 00001                  |
+| discrete    | input            | **din**  | 1    | read only    | 02             | contact          | 10001                  |
 | analog      | output           | **aout** | 16   | read / write | 03, 06, 16     | holding register | 40001                  |
 | analog      | input            | **ain**  | 16   | read only    | 04             | input register   | 30001                  |
 
@@ -103,16 +103,16 @@ CLAGE devices do operate with types as defined in ISO/IEC 14882:
 
 | short | ISO/IEC name | signing  | bits | number of modbus signals/registers           |
 | ----- | ------------ | -------- | ---- | -------------------------------------------- |
-| bool  | bool         | -        |  1   | one coil or contact, discrete signal         |
-|  u8   | uint8_t      | unsigned |  8   | lower 8 bits of a analog signal or register  |
-|  u16  | uint16_t     | unsigned |  16  | all 16 bits of a analog signal or register   |
-|  u32  | uint32_t     | unsigned |  32  | two consecutive analog signals or registers  |
-|  u64  | uint64_t     | unsigned |  64  | four consecutive analog signals or registers |
-| float | float        | signed   |  32  | two consecutive analog signals or registers  |
-|  i8   | int8_t       | signed   |  8   | lower 8 bits of a analog signal or register  |
-|  i16  | int16_t      | signed   |  16  | all 16 bits of a analog signal or register   |
-|  i32  | int32_t      | signed   |  32  | two consecutive analog signals or registers  |
-|  i64  | int64_t      | signed   |  64  | four consecutive analog signals or registers |
+| bool  | bool         | -        | 1    | one coil or contact, discrete signal         |
+| u8    | uint8_t      | unsigned | 8    | lower 8 bits of a analog signal or register  |
+| u16   | uint16_t     | unsigned | 16   | all 16 bits of a analog signal or register   |
+| u32   | uint32_t     | unsigned | 32   | two consecutive analog signals or registers  |
+| u64   | uint64_t     | unsigned | 64   | four consecutive analog signals or registers |
+| float | float        | signed   | 32   | two consecutive analog signals or registers  |
+| i8    | int8_t       | signed   | 8    | lower 8 bits of a analog signal or register  |
+| i16   | int16_t      | signed   | 16   | all 16 bits of a analog signal or register   |
+| i32   | int32_t      | signed   | 32   | two consecutive analog signals or registers  |
+| i64   | int64_t      | signed   | 64   | four consecutive analog signals or registers |
 
 Each parameter of a modbus device has one of these types and a number or ID within this signal types numbering of the first or only register used.
 Parameter that need to be represented by more than one modbus signal, are represented by consecutive registers.
@@ -372,12 +372,12 @@ This can be done in different ways:
 * Many proprietary systems offer open or free interfaces and platform connections that are funded through device costs or fees.
   * **[Amazon Alexa](https://alexa.amazon.com)**:
     * **[myHomeControl Skill](https://www.amazon.de/myHomeControl-by-BootUp/dp/B06XNN7X9K)**
-    * **[Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K)** see [Amazon Echo (Alexa) integration~(https://openrb.com/amazon-echo-alexa-integration/)
+    * **[Logic Machine Skill](https://www.amazon.de/-/en/Logic-Machine/dp/B09WRF878K)** see [Amazon Echo (Alexa) integration](https://openrb.com/amazon-echo-alexa-integration/)
   * **[Google Assistant](https://assistant.google.com)**:
     * **[iRidium gateway](https://58iridi.com/homekit/)**
 
-* Some proprietary systems do offer interfacing to cloud based voice control by dedicated devised.
-  * ** [Gira S1](https://www.gira.de/produkte/smart-home/gira-s1)
+* Some proprietary systems do offer interfacing to cloud based voice control by dedicated devices.
+  * **[Gira S1](https://www.gira.de/produkte/smart-home/gira-s1)**
 
 * Some open systems do provide platform connection that is funded by fee.
   * **[Amazon Alexa](https://alexa.amazon.com)**:
@@ -386,6 +386,13 @@ This can be done in different ways:
     * **[Home Assistant](https://www.home-assistant.io/integrations/google_assistant/)**
 
 t.b.c.
+
+### Integration by Ontology
+
+[EEBUS](https://www.eebus.org) has published a whitepaper [Code of Conduct 1.0](https://www.eebus.org/wp-content/uploads/2026/08/CoC_1_0_Whitepaper_V5_EN_FIN.pdf) *An analysis of the requirements for home appliances and heat pumps* in its [specifications media](https://www.eebus.org/specifications-media/).
+As of 15 July 2026 for home appliances, the whitepaper considers only washing machines, tumble dryers, washer-dryers and dishwashers.
+However, the fundamental idea of integrating devices by semantically mapping their interfaces - in the form of ontologies - to semantic frameworks is applicable to any device with a communication interface.
+The [subdirectory src/saref](../blob/main/src/saref/README.md) contains an initial draft of a Python script that can be used to augment the Modbus/RTU parameter table with semantic information.
 
 ### Connect by Gateway
 
